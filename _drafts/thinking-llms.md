@@ -4,6 +4,42 @@ tags: [English en, artificial intelligence AI large language models LLM]
 mastodon: 
 ---
 
+I see value of LLMs in my work.
+
+Pre-LLM phenomenon of acting without thinking > phenomenon of interacting with LLM without thinking
+
+I have a job where I need to provide thinking on my own > LLM can't replace all valuable forms of human thinking.
+
+LLMs are cheap and available > The value I provide is in the human thinking I provide
+    The valuable human thinking can be in using the LLM effectively.
+
+LLMs raise the bar for work quality.
+- In some situations, lower quality work from the LLMs will be acceptable due the cost savings > less work for me.
+- It is easy to produce AI Slop > Flood of AI-slop > difficulty to be noticed. Here remains idea of being so good the can't ignore you.
+- People that extract the most value of LLMs will be able to do more/better with less/faster.
+- High quality human thinking is even more valuable, because the output gets multiplied by LLMs.
+
+Using LLMs effectevely is a balancing act of thinking througlhy and delegeting the thinking to LLMs.
+
+
+LLMs can support valuable human thinking.
+- Rewrite fluidly a draft. Allows faster iterations. Draft > LLM rewrite > draft > LLM rewrite > ... > final version
+    - In the same way a programmer iterates with LLMs for code, I use LLMs to iterate in prose to convey information to other humans.
+    - In the same way a human a programmer writes context to write code in a certain way, I give instructions for the LLM to write in a certain way. E.g. using language level B2, British English, do not abuse the rule of 3. Short sentences.
+- Quality control.
+    - Check internal consistency.
+    - Check consistency with references.
+
+
+It does not matter if the LLMs does my writing.
+The customer does not pay me for my personality.
+The customer pays my for the knowledge I provide.
+I find the way LLMs write mostly obnoctious.
+My blog is different.
+My blog is a way for myself to communicate.
+My language is part of my communication.
+My style does not match what an LLM writes.
+
 ## Thinking in the age of LLMs
 
 LLMs exacerbate the lack the human thinking.
