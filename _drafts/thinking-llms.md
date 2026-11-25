@@ -4,9 +4,23 @@ tags: [English en, artificial intelligence AI large language models LLM]
 mastodon: 
 ---
 
-I see value of LLMs in my work.
+I started embracing Microsoft Copilot at work.
+I noticed pattern of reaching out to LLMs without thinking.
+This was the motivation to write the blog post *Thinking is good, actually*.
 
-Pre-LLM phenomenon of acting without thinking > phenomenon of interacting with LLM without thinking
+I have the instinct of acting without thinking.
+The problem is expanded by LLM.
+With vague prompts, LLM output looks impressive at a glance, but is useless.
+
+There is also value in LLM.
+
+Since the LLMs are cheap and plentiful, anybody can use them.
+The value I provide is in the human thinking that cannot easily be delegated to the LLM.
+In my opinion, LLMs can improve the output, either with better or cheaper (less brainpower to pay) or faster.
+
+It makes it more difficult to stand out.
+Everybody can produce fast and a lot without thinking.
+AI raises the bar for quality of work.
 
 I have a job where I need to provide thinking on my own > LLM can't replace all valuable forms of human thinking.
 
