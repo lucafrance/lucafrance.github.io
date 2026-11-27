@@ -1,6 +1,6 @@
 ---
-title: Different ways to put Harvey balls in PowerPoint
-tags: []
+title: Different ways to put Harvey balls in PowerPoint ⭘ ◔ ◑ ◕ ⬤
+tags: [English en, Microsoft Office, Windows]
 mastodon: 
 ---
 
