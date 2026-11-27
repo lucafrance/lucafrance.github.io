@@ -6,18 +6,16 @@ mastodon:
 
 ## Unicode characters
 
-There are Unicode characters for the Harvey Balls.
-This is my preferred way.
-It is very practical to add Harvey balls this way to a table.
-You can copy them from the following list or from [Wikipedia](https://en.wikipedia.org/w/index.php?title=Harvey_balls&oldid=1304304566)[^insert-symbol].
+Copy/paste the Unicode characters.
+You can find the characters also in the *Insert > Symbol* menu, but it is much more practical to copy them from a reference.
 
-```
-⭘
-◔
-◑
-◕
-⬤
-```
+| Character | Unicode code |
+|---|---|
+| ⭘ | [2B58 - HEAVY CIRCLE](https://www.unicode.org/Public/18.0.0/charts/nameslist/2b00/#2b58) |
+| ◔ | [25D4 - CIRCLE WITH UPPER RIGHT QUADRANT BLACK](https://www.unicode.org/Public/18.0.0/charts/nameslist/25a0/#25d4) |
+| ◑ | [25D1 - CIRCLE WITH RIGHT HALF BLACK](https://www.unicode.org/Public/18.0.0/charts/nameslist/25a0/#25d1) |
+| ◕ | [25D5 - CIRCLE WITH ALL BUT UPPER LEFT QUADRANT BLACK](https://www.unicode.org/Public/18.0.0/charts/nameslist/25a0/#25d5) |
+| ⬤ | [2B24 - BLACK LARGE CIRCLE](https://www.unicode.org/Public/18.0.0/charts/nameslist/2b00/#2b24) |
 
 I use this AutoHotkey configuration to enter them directly.
 
@@ -29,7 +27,6 @@ I use this AutoHotkey configuration to enter them directly.
 ::harvey4::⬤
 ```
 
-[^insert-symbol] You can find the characters also in the *Insert > Symbol* menu, but it is much more practical to copy them from a reference.
 
 My favourite way.
 Put balls in a table
