@@ -27,18 +27,16 @@ I use this AutoHotkey configuration to enter them directly.
 ::harvey4::⬤
 ```
 
+This is the most practical way in my Opinion.
+Just put the characters in a table, one per cell.
+The Harvey Balls can be aligned automatically
 
-My favourite way.
-Put balls in a table
-Table background can be invisible
+## SVG icons
 
-You can copy from Wikipedia: https://en.wikipedia.org/w/index.php?title=Harvey_balls&oldid=1304304566
+If you have Microsoft 365, you can use the [included Harvey balls icons](https://support.microsoft.com/en-us/powerpoint/insert-icons-in-microsoft-365).
+If not, there are plenty of free options online, like [this one on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harveyballs.v2.svg).
 
-AutoHotkey configuration
-
-## PowerPoint icons
-
-Not recommended. For every change you must delete the shape and re-align it with the rest.
+I don't like this option.
 
 
 ## Excel table with conditional formatting
