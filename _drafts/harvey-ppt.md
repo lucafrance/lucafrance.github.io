@@ -34,7 +34,14 @@ The Harvey Balls can be aligned automatically
 ## SVG icons
 
 If you have Microsoft 365, you can use the [included Harvey balls icons](https://support.microsoft.com/en-us/powerpoint/insert-icons-in-microsoft-365).
-If not, there are plenty of free options online, like [this one on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harveyballs.v2.svg).
+
+https://icon-sets.iconify.design/boxicons/circle/
+https://icon-sets.iconify.design/boxicons/circle-quarter-filled/
+https://icon-sets.iconify.design/boxicons/circle-half-filled/
+https://icon-sets.iconify.design/boxicons/circle-three-quarter-filled/
+https://icon-sets.iconify.design/boxicons/circle-filled/
+License https://github.com/box-icons/boxicons-core/tree/36275f54e2e221e8e39f0571ef5bb221872188a2
+Tutti i file vengono da qui, posso linkare direttamente: https://github.com/box-icons/boxicons-core/tree/main/svg/filled
 
 I don't like this option.
 
