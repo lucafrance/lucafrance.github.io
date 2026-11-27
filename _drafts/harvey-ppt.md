@@ -27,7 +27,7 @@ I use this AutoHotkey configuration to enter them directly.
 ::harvey4::⬤
 ```
 
-This is the most practical way in my Opinion.
+This is the most practical way in my opinion.
 Just put the characters in a table, one per cell.
 The Harvey Balls can be aligned automatically
 
