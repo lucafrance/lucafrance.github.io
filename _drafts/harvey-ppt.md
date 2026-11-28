@@ -42,10 +42,11 @@ After copying over the icons, click on *Graphics Format* > *Convert to Shape* co
 ![PowerPoint ribbon showing the *Graphics Format* > *Convert to Shape* position](/assets/2026/harvey-ppt/ppt-convert-to-shape.png)
 
 A set of template icons can be kept outside of the visible area of the slide.
+
 I don't like this option.
+The result looks very similar to using the Unicode characters, but is much more laborious.
 The icons need to be aligned individually and can't be integrated cleanly with a table.
 For every update each updated balls needs to be copied and re-aligned.
-
 
 
 
