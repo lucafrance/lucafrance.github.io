@@ -7,7 +7,7 @@ mastodon:
 ## Unicode characters
 
 Copy/paste the Unicode characters.
-You can find the characters also in the *Insert > Symbol* menu, but it is much more practical to copy them from a reference.
+You can find the characters in the *Insert > Symbol* menu, but it is much more practical to copy them from a reference.
 
 | Character | Unicode code |
 |---|---|
@@ -27,23 +27,26 @@ I use this AutoHotkey configuration to enter them directly.
 ::harvey4::⬤
 ```
 
-This is the most practical way in my opinion.
-Just put the characters in a table, one per cell.
-The Harvey Balls can be aligned automatically
+This is my preferred option.
+I put the characters into a table, one per cell.
+The Harvey balls are automatically aligned with the table settings.
 
 ## SVG icons
 
 If you have Microsoft 365, you can use the [included Harvey balls icons](https://support.microsoft.com/en-us/powerpoint/insert-icons-in-microsoft-365).
 
-https://icon-sets.iconify.design/boxicons/circle/
-https://icon-sets.iconify.design/boxicons/circle-quarter-filled/
-https://icon-sets.iconify.design/boxicons/circle-half-filled/
-https://icon-sets.iconify.design/boxicons/circle-three-quarter-filled/
-https://icon-sets.iconify.design/boxicons/circle-filled/
-License https://github.com/box-icons/boxicons-core/tree/36275f54e2e221e8e39f0571ef5bb221872188a2
-Tutti i file vengono da qui, posso linkare direttamente: https://github.com/box-icons/boxicons-core/tree/main/svg/filled
+If not, there are plenty of free and/or freely licensed options online;
+like these ones by [Boxicons](https://boxicons.com) on [GitHub](https://github.com/box-icons/boxicons-core/tree/36275f54e2e221e8e39f0571ef5bb221872188a2).
 
+After copying over the icons, click on *Graphics Format* > *Convert to Shape* command to use them.
+![PowerPoint ribbon showing the *Graphics Format* > *Convert to Shape* position](/assets/2026/harvey-ppt/ppt-convert-to-shape.png)
+
+A set of template icons can be kept outside of the visible area of the slide.
 I don't like this option.
+The icons need to be aligned individually and can't be integrated cleanly with a table.
+For every update each updated balls needs to be copied and re-aligned.
+
+
 
 
 ## Excel table with conditional formatting
