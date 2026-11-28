@@ -31,14 +31,16 @@ This is my preferred option.
 I put the characters into a table, one per cell.
 The Harvey balls are automatically aligned with the table settings.
 
+< screenshot slide>
+
 ## SVG icons
 
 If you have Microsoft 365, you can use the [included Harvey balls icons](https://support.microsoft.com/en-us/powerpoint/insert-icons-in-microsoft-365).
 
 If not, there are plenty of free and/or freely licensed options online;
-like these ones by [Boxicons](https://boxicons.com) on [GitHub](https://github.com/box-icons/boxicons-core/tree/36275f54e2e221e8e39f0571ef5bb221872188a2).
+like [these ones](/assets/2026/harvey-ppt/boxicons-harvey-balls.zip) by [Boxicons](https://boxicons.com) on [GitHub](https://github.com/box-icons/boxicons-core/tree/36275f54e2e221e8e39f0571ef5bb221872188a2).
+Click on *Graphics Format* > *Convert to Shape* command to use them.
 
-After copying over the icons, click on *Graphics Format* > *Convert to Shape* command to use them.
 ![PowerPoint ribbon showing the *Graphics Format* > *Convert to Shape* position](/assets/2026/harvey-ppt/ppt-convert-to-shape.png)
 
 A set of template icons can be kept outside of the visible area of the slide.
@@ -49,6 +51,7 @@ The icons need to be aligned individually and can't be integrated cleanly with a
 For every update each updated balls needs to be copied and re-aligned.
 
 
+< screenshot slide>
 
 ## Excel table with conditional formatting
 
