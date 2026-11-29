@@ -35,7 +35,9 @@ The Harvey balls are automatically aligned with the table settings.
 
 ## SVG icons
 
-If you have Microsoft 365, you can use the [included Harvey balls icons](https://support.microsoft.com/en-us/powerpoint/insert-icons-in-microsoft-365).
+If you have Microsoft 365, you can use the [included Harvey balls icons](https://support.microsoft.com/en-us/powerpoint/insert-icons-in-microsoft-365)[^ms-support-archive].
+
+[^ms-support-archive]: [Copy of the page](/assets/2026/harvey-ppt/2026-11-29-insert-icons-ms-365-miccrosoft-support.html)
 
 If not, there are plenty of free and/or freely licensed options online;
 like [these ones](/assets/2026/harvey-ppt/boxicons-harvey-balls.zip) by [Boxicons](https://boxicons.com) on [GitHub](https://github.com/box-icons/boxicons-core/tree/36275f54e2e221e8e39f0571ef5bb221872188a2).
@@ -73,3 +75,4 @@ But if the format does not matter, you might as well use the Excel file as repor
 - [PowerPoint example](/assets/2026/harvey-ppt/harvey-balls.pptx)
 - [Excel example](/assets/2026/harvey-ppt/harvey-balls.xlsx)
 
+## Footnotes
