@@ -2,7 +2,7 @@
 title: Different ways to put Harvey balls in PowerPoint ⭘ ◔ ◑ ◕ ⬤
 tags: [English en, Microsoft Office, Windows]
 excerpt: ⭘ ◔ ◑ ◕ ⬤
-mastodon: 
+mastodon: https://mastodon.social/@lucafeu/117699037344284337
 ---
 
 ## Unicode characters
