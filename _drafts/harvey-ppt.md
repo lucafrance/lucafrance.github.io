@@ -1,6 +1,7 @@
 ---
 title: Different ways to put Harvey balls in PowerPoint ⭘ ◔ ◑ ◕ ⬤
 tags: [English en, Microsoft Office, Windows]
+excerpt: ⭘ ◔ ◑ ◕ ⬤
 mastodon: 
 ---
 
@@ -35,31 +36,30 @@ The Harvey balls are automatically aligned with the table settings.
 
 ## SVG icons
 
-If you have Microsoft 365, you can use the [included Harvey balls icons](https://support.microsoft.com/en-us/powerpoint/insert-icons-in-microsoft-365)[^ms-support-archive].
-
-[^ms-support-archive]: [Copy of the page](/assets/2026/harvey-ppt/2026-11-29-insert-icons-ms-365-miccrosoft-support.html)
-
-If not, there are plenty of free and/or freely licensed options online;
-like [these ones](/assets/2026/harvey-ppt/boxicons-harvey-balls.zip) by [Boxicons](https://boxicons.com) on [GitHub](https://github.com/box-icons/boxicons-core/tree/36275f54e2e221e8e39f0571ef5bb221872188a2)[^copy-repository].
+There are Harvey balls icons [available with Microsoft 365](https://support.microsoft.com/en-us/powerpoint/insert-icons-in-microsoft-365)[^ms-support-archive].
+Alternatively, there are plenty of free and/or freely licensed options online, like [these ones](/assets/2026/harvey-ppt/boxicons-harvey-balls.zip) by [Boxicons](https://boxicons.com) on [GitHub](https://github.com/box-icons/boxicons-core/tree/36275f54e2e221e8e39f0571ef5bb221872188a2)[^copy-repository].
 Click on *Graphics Format* > *Convert to Shape* command to use them.
-
-[^copy-repository]: [Copy of the repository](/assets/2026/harvey-ppt/2026-11-29-boxicons-core.zip)
 
 ![PowerPoint ribbon showing the *Graphics Format* > *Convert to Shape* position](/assets/2026/harvey-ppt/ppt-convert-to-shape.png)
 
-A set of template icons can be kept outside of the visible area of the slide.
+[^ms-support-archive]: [Copy of the page](/assets/2026/harvey-ppt/2026-11-29-insert-icons-ms-365-miccrosoft-support.html)
+[^copy-repository]: [Copy of the entire repository](/assets/2026/harvey-ppt/2026-11-29-boxicons-core.zip)
+
+A set of template icons can be then kept outside of the visible area of the slide.
+
+![PowerPoint's "Harvey balls with SVG icons" slide shows a Phase 1 to Phase 4 table of Harvey ball icons, and above the slide's visible area sit five template icons (empty, quarter, half, three-quarter, full circle) beside the text "← template icons to copy."](/assets/2026/harvey-ppt/template-icons.png)
 
 I don't like this solution.
 The result looks very similar to using the Unicode characters, but is much more laborious.
 The icons need to be aligned individually and can't be integrated cleanly with a table.
-For every update each updated balls needs to be copied and re-aligned.
+For every update each edited ball needs to be copied and re-aligned.
 
 ![PowerPoint slide with Harvey balls as SVG icons](/assets/2026/harvey-ppt/ppt-icons.png)
 
 ## Excel table with conditional formatting
 
-Enter 0 to 4 integers in Excel to represent the different stages.
-Apply this conditional formatting rules to see the corresponding Harvey balls
+Use integers from 0 to 4 to represent the different stages in Excel.
+Apply this conditional formatting rule to see the corresponding Harvey balls
 
 {:refdef: style="text-align: center;"}
 ![Excel's Edit Formatting Rule window sets an icon-only Harvey-ball scale where values of 4 or more show a full circle, 3 a three-quarter circle, 2 a half circle, 1 a quarter circle, and below 1 an empty circle.](/assets/2026/harvey-ppt/conditional-formatting-harvey-balls.png){: width="70%" }
