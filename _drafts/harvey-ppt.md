@@ -60,15 +60,14 @@ For every update each edited ball needs to be copied and re-aligned.
 
 Use integers from 0 to 4 to represent the different stages in Excel.
 Apply this conditional formatting rule to see the corresponding Harvey balls
+To keep the Harvey balls visible in PowerPoint, copy the table as image or as embedded object.
 
 {:refdef: style="text-align: center;"}
 ![Excel's Edit Formatting Rule window sets an icon-only Harvey-ball scale where values of 4 or more show a full circle, 3 a three-quarter circle, 2 a half circle, 1 a quarter circle, and below 1 an empty circle.](/assets/2026/harvey-ppt/conditional-formatting-harvey-balls.png){: width="70%" }
 {: refdef}
 
-To keep the Harvey balls visible in PowerPoint, copy the table as image or as embedded object.
-The format can't be edited in PowerPoint with this solution.
-If the format does not matter, then this approach is fine.
-But if the format does not matter, you might as well use the Excel file as reporting document directly.
+I don't like this solution either, because the format can't be edited in PowerPoint.
+In the situations where the poor format of this solution is acceptable, it makes more sense to use the Excel file directly as reporting document.
 
 ![PowerPoint slide with Harvey balls copied from Excel](/assets/2026/harvey-ppt/ppt-excel.png)
 
