@@ -27,7 +27,7 @@ I use this AutoHotkey configuration to enter them directly.
 ::harvey4::⬤
 ```
 
-This is my preferred option.
+This is my preferred solution.
 I put the characters into a table, one per cell.
 The Harvey balls are automatically aligned with the table settings.
 
@@ -45,7 +45,7 @@ Click on *Graphics Format* > *Convert to Shape* command to use them.
 
 A set of template icons can be kept outside of the visible area of the slide.
 
-I don't like this option.
+I don't like this solution.
 The result looks very similar to using the Unicode characters, but is much more laborious.
 The icons need to be aligned individually and can't be integrated cleanly with a table.
 For every update each updated balls needs to be copied and re-aligned.
@@ -61,6 +61,6 @@ Apply this conditional formatting rules to see the corresponding Harvey balls
 ![Excel's Edit Formatting Rule window sets an icon-only Harvey-ball scale where values of 4 or more show a full circle, 3 a three-quarter circle, 2 a half circle, 1 a quarter circle, and below 1 an empty circle.](/assets/2026/harvey-ppt/conditional-formatting-harvey-balls.png)
 
 To keep the Harvey balls visible in PowerPoint, copy the table as image or as embedded object.
-The format can't be edited in PowerPoint with this option.
+The format can't be edited in PowerPoint with this solution.
 If the format does not matter, then this approach is fine.
 But if the format does not matter, you might as well use the Excel file as reporting document directly.
