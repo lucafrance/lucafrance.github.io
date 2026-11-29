@@ -40,8 +40,10 @@ If you have Microsoft 365, you can use the [included Harvey balls icons](https:/
 [^ms-support-archive]: [Copy of the page](/assets/2026/harvey-ppt/2026-11-29-insert-icons-ms-365-miccrosoft-support.html)
 
 If not, there are plenty of free and/or freely licensed options online;
-like [these ones](/assets/2026/harvey-ppt/boxicons-harvey-balls.zip) by [Boxicons](https://boxicons.com) on [GitHub](https://github.com/box-icons/boxicons-core/tree/36275f54e2e221e8e39f0571ef5bb221872188a2).
+like [these ones](/assets/2026/harvey-ppt/boxicons-harvey-balls.zip) by [Boxicons](https://boxicons.com) on [GitHub](https://github.com/box-icons/boxicons-core/tree/36275f54e2e221e8e39f0571ef5bb221872188a2)[^copy-repository].
 Click on *Graphics Format* > *Convert to Shape* command to use them.
+
+[^copy-repository]: [Copy of the repository](/assets/2026/harvey-ppt/2026-11-29-boxicons-core.zip)
 
 ![PowerPoint ribbon showing the *Graphics Format* > *Convert to Shape* position](/assets/2026/harvey-ppt/ppt-convert-to-shape.png)
 
