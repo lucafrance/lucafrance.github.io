@@ -31,7 +31,7 @@ This is my preferred solution.
 I put the characters into a table, one per cell.
 The Harvey balls are automatically aligned with the table settings.
 
-< screenshot slide>
+![PowerPoint slide with Harvey balls as Unicode characters](/assets/2026/harvey-ppt/ppt-unicode.png)
 
 ## SVG icons
 
@@ -50,8 +50,7 @@ The result looks very similar to using the Unicode characters, but is much more 
 The icons need to be aligned individually and can't be integrated cleanly with a table.
 For every update each updated balls needs to be copied and re-aligned.
 
-
-< screenshot slide>
+![PowerPoint slide with Harvey balls as SVG icons](/assets/2026/harvey-ppt/ppt-icons.png)
 
 ## Excel table with conditional formatting
 
@@ -64,3 +63,5 @@ To keep the Harvey balls visible in PowerPoint, copy the table as image or as em
 The format can't be edited in PowerPoint with this solution.
 If the format does not matter, then this approach is fine.
 But if the format does not matter, you might as well use the Excel file as reporting document directly.
+
+![PowerPoint slide with Harvey balls copied from Excel](/assets/2026/harvey-ppt/ppt-excel.png)
