@@ -19,6 +19,10 @@ E.g. based on $document-1, -2, -3, phrase reccomendation to establish service co
 
 Balancing act to keep the high-value thinking to myself and delegate the low-value "thinking" to the machine.
 
+LLMs did not replace all jobs yet.
+Source: I am still employed.
+
+
 Collecting information is not easily automatable.
 
 I am writing a lot, to feed the information to the machine.

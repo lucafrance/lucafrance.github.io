@@ -33,14 +33,13 @@ I can find all instances quicker and iterate faster.
 Using LLMs is a peril but also opportunity.
 Balancing act to keep the high-value thinking to myself and delegate the low-value "thinking" to the machine.
 
-LLMs are cheap and easy to use.
-Everybody can use them poorly.
-The added value is in my human thinking for non-LLM-friendly tasks.
-Thinking is now more important than ever, differentiating factor at work
+In job which LLMs can contribute two things are happening.
+- Is is easy to produce a lot of crap with low quality thinking effort.
+- With high quality thinking there are significant improvements in speed and quality by leveraging LLMs.
 
-LLMs did not replace all jobs yet.
-Source: I am still employed.
-
+If a job can be fully automated by LLMs it will.
+As long as there are non-LLM friendly task, the human thinking is the differentiating factor.
+The advent for LLM raises the bar of the value of human thinking.
 
 
 Iterative approaches in organising information.
