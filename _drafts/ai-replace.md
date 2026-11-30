@@ -17,8 +17,6 @@ It is not good to provide recommendation directly.
 It works better to give indication of recommendation.
 E.g. based on $document-1, -2, -3, phrase reccomendation to establish service continuity management with consistent phrasing as in $document-for-standard-x
 
-Balancing act to keep the high-value thinking to myself and delegate the low-value "thinking" to the machine.
-
 Collecting information is not easily automatable.
 
 I am writing a lot, to feed the information to the machine.

@@ -14,9 +14,6 @@ I have to use PowerPoint for work[^bad-medium]
 
 I like throwing shapes on slide in rough position of what I want and let Copilot figure out how to put it orderly.
 
-I like referencing documents to do quality check.
-E.g. Check that the information in the presentation is consistent with $attachment1, $attachment2, $attachment3.
-
 I like that I can apply stylistic changes to the entire presentation quickly.
 
 Copilot replaces work that previously often an intern would have done.
@@ -32,7 +29,6 @@ E.g.: the customer doesn't care about that, this is not what the customer wants,
 As long I do have to do the information collection in real life my job is safe.
 I am a meat proxy for information from the real world to the machine.
 Assuming that the machine has the full information, might be able to do a good enough job and one day replace me.
-
 
 
 Copilot works very well if I provide an outline already structured with the information I want to present.
