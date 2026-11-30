@@ -4,7 +4,11 @@ tags: []
 mastodon: 
 ---
 
-My previous post is motivated, that thinking without acting is exacerbated by LLMs.
+I recently wrote [a blog post]({% post_url 2026/2026-11-24-thinking-good.md %}) to remind me that thinking is good.
+In particular, I was bothered by the temptation of acting without thinking.
+The waste from lack of thinking has been exacerbated for me with the advent of LLMs.
+LLMs can generate so much output so fast, that it can give the feeling of productivity while only slop is being generated.
+The lack of thinking can continue for longer before being identified.
 
 LLMs did not replace all jobs yet.
 Source: I am still employed.
