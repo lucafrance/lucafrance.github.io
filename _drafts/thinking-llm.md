@@ -18,28 +18,38 @@ You can then add the context to improve the output.
 If there is no thinking, the context does not get added.
 Keep working on output which can't improve, because part of the necessary input (given by your thinking) is missing.
 
+Despite disadvantage, I love LLMs and don't ever want to work without them.
+There are plenty of task which are LLM-friendly.
+When LLMs works well it feels like magic.
+I can improve quality and produce quicker.
+- Find information 
+- E.g. Quality check with references.
+    - E.g. Check that the information in the presentation is consistent with $attachment1, $attachment2, $attachment3.
+- Consistency of wording. Grammar. Consistent style.
+- Update concepts.
+I found out that thing works other than expected.
+I can find all instances quicker and iterate faster.
+
+Using LLMs is a peril but also opportunity.
+Balancing act to keep the high-value thinking to myself and delegate the low-value "thinking" to the machine.
+
+LLMs are cheap and easy to use.
+Everybody can use them poorly.
+The added value is in my human thinking for non-LLM-friendly tasks.
+Thinking is now more important than ever, differentiating factor at work
 
 LLMs did not replace all jobs yet.
 Source: I am still employed.
 
 
-There are jobs which are good to be delegated to LLMs.
-When LLMs works well it feels like magic.
-- E.g. Quality check with references.
-    - E.g. Check that the information in the presentation is consistent with $attachment1, $attachment2, $attachment3.
 
 Iterative approaches in organising information.
 I don't get paid for my personality, I get paid to convey information.
 
-Balancing act to keep the high-value thinking to myself and delegate the low-value "thinking" to the machine.
 
 Amount of LLM-friendly tasks is going to grow over time.
 In part improvement of models, in part better integration of models with other tools (aka agents).
 No clue how much, this blog post is about status now in my job.
 What happens as the capabilities of LLMs improve is topic for other blog post.
 
-LLMs are cheap and easy to use.
-Everybody can use them poorly.
-The added value is in my human thinking for non-LLM-friendly tasks.
-Thinking is now more important than ever, differentiating factor at work
 
