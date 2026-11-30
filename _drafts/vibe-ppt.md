@@ -23,6 +23,9 @@ Copilot replaces work that previously often an intern would have done.
 
 Text It maybe lacks personality, but it is fine.
 Good enough and boring is good in business.
+I get paid for content, not for personality.
+Still default text is obnoxious.
+I have my prompt to make it good enough.
 
 Why is it working.
 If I tell Copilot to do analysis, in general it does not know whole context, therefore results are wild.
