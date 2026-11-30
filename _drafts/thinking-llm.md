@@ -1,10 +1,11 @@
 ---
-title: Thinking at work in the age of LLMs
+title: The value of thinking in the age of LLMs
 tags: []
-mastodon: 
+mastodon:
 ---
 
-I recently wrote [a blog post]({% post_url 2026/2026-11-24-thinking-good.md %}) to remind me that thinking is good.
+
+I argued in an [earlier blog post]({% post_url 2026/2026-11-24-thinking-good %}) about the virtue of thinking and the perils of acting without thinking.
 In particular, I was bothered by the temptation of acting without thinking.
 My motivation for the blog post is that the waste from lack of thinking has been exacerbated for me with the advent of LLMs.
 LLMs can generate so much output so fast, that it can give the feeling of productivity while only slop is being generated.
@@ -46,5 +47,6 @@ Amount of LLM-friendly tasks is going to grow over time.
 In part improvement of models, in part better integration of models with other tools (aka agents).
 No clue how much, this blog post is about status now in my job.
 What happens as the capabilities of LLMs improve is topic for other blog post.
+
 
 
