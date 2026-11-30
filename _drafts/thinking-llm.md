@@ -42,10 +42,6 @@ As long as there are non-LLM friendly task, the human thinking is the differenti
 The advent for LLM raises the bar of the value of human thinking.
 
 
-Iterative approaches in organising information.
-I don't get paid for my personality, I get paid to convey information.
-
-
 Amount of LLM-friendly tasks is going to grow over time.
 In part improvement of models, in part better integration of models with other tools (aka agents).
 No clue how much, this blog post is about status now in my job.
