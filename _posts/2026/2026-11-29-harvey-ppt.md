@@ -7,7 +7,7 @@ mastodon: https://mastodon.social/@lucafeu/117699037344284337
 
 ## Unicode characters
 
-Copy/paste the Unicode characters.
+Copy/paste the Unicode characters representing Harvey balls.
 You can find the characters in the *Insert > Symbol* menu, but it is much more practical to copy them from a reference.
 
 | Character | Unicode code |
