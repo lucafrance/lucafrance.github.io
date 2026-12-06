@@ -7,17 +7,15 @@ mastodon:
 Jensen Huang [testified before the US Senate](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) on December 3, 2026.
 I watched the entire thing, and my poor opinion of whim only got worse.
 If you are willing to give him the benefit of the doubt, he showed gross negligence.
-More likely, he betrayed his own country and completely disregards the rule of law.
+More likely, he betrayed his country and completely disregards the rule of law.
 
 Jensen Huang's reinstatement is a disgrace for Nvidia, the tech industry, and US democracy[^rule-of-three].
 
 [^rule-of-three]: This wasn't an LLM artificially applying the rule of three; I see the disgrace in those three things in particular.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/d-jQsrSTNhY?si=g8uXFf0KlXoSrUNu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ## Jensen Huang has no integrity
 
-Senator Kennedy's comments have been [reproduced](https://www.ilpost.it/2026/12/04/domande-kennedy-huang-elvis-sole/) [multiple](https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments) [times](https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30) because of their memorability, but I believe the key of his message has been lost in the memes.[^john-kennedy]
+Senator Kennedy's comments have been [reproduced](https://www.ilpost.it/2026/12/04/domande-kennedy-huang-elvis-sole/) [multiple](https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments) [times](https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30) because of their memorability, but I believe the key of his message has been lost in the memes[^john-kennedy].
 
 [^john-kennedy]: Side note: John Kennedy was and remains a disgusting individual. The legitimacy of his remarks in the hearing, nor any quality he might have, can ever redeem [his fascist actions](https://apnews.com/article/donald-trump-bill-cassidy-impeachments-trump-impeachment-john-kennedy-8304c99799ed929afa13c058c95c5756).
 
@@ -57,6 +55,9 @@ His is unfit to lead any business of any importance and should not have been rei
 > [...]
 
 ## Jensen Huang is in bed with Donald J. Trump
+
+Plenty of questions by the Democrat senators were about Trump's interference in reinstating Huang as CEO.
+They are not meme-friendly as Kennedy's remarks, but are much more important for democracy.
 
 There were questions about how Donald Trump interfered for his reinstatement.
 
