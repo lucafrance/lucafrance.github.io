@@ -1,5 +1,5 @@
 ---
-title: Jensen Huang's hearing was a fever dream
+title: Jensen Huang is not stupid
 tags: []
 mastodon: 
 ---
@@ -59,18 +59,30 @@ He is unfit to lead any business of any importance and should not have been rein
 Plenty of questions by the Democrat senators were about Trump's interference in reinstating Huang as CEO.
 They are not meme-friendly as Kennedy's remarks, but are much more important for democracy.
 
-There were questions about how Donald Trump interfered for his reinstatement.
+Some of Huang's most ludicrous answers were to Senator Warnock.
+Again, I refuse the premise that he is so spectacularly stupid as he claims.
+He knows the Trump's disregard for the rule of law.
+He knows Trumps's family got richer with Nvidia.
+He knows Trump interfered with Nvidia's board of directors to reinstate him.
 
-He claims ignorance about Trump's family investments in Nvidia.
+Now he has the butt face of claiming that he only cares about the good of the nation.
+Huang, like many others, had no problem in pleasing Trump's administration for his personal gains.
+If there is any justice left in the United States, he must be punished.
 
-Bullshit answer to the ball room.
-
-Different rules for billionaires.
-
-In a country with functional institutions:
-- He would have been fired much earlier by Nvidia's board of directors,
-- He would have stayed fired.
-- The government would not have interfered with the decision.
+> Warnock: Thank you, Mr. Chair. Mr. Huang, you've known President Trump for a couple years. The Wall Street Journal reports that you first met in January 2025. A few months later, you attended a million dollar dinner with him at Mar-a-Lago. Mar-a-Lago, that must have been quite a million dollars. Last fall, your company donated $25 million, donated $25 million to President Trump's ballroom. And this year the president has made millions on Nvidia's stock. When your poor judgment costs you your job, the president who made millions on Nvidia made a deal to get you your job back. Why do you think that is, Mr. Huang? Why did the president of the United States take time out to make sure that the leader of a company got his job back?
+> 
+> Huang: First of all, he got no deal to get my job back. Second of all -
+> 
+> Warnock: President said that he made a deal. He said that he made a deal to get you your job back. I'm asking you, why do you think Donald Trump made a deal to get your job back? Why was that so important to him?
+> 
+> Huang: How about that? I can't say what's on President Trump's mind, but that you have to ask himself. However, I can tell you that he's proud of Nvidia. He believes that I'm the right CEO for Nvidia and he believes that this industry is really important to the United States. I didn't pay a million dollars to have dinner with him. I happened to be in Florida to receive the Edison Award. He heard about that. He invited me there because he was already having an event.
+> 
+> Warnock: Did your company donate $25 million to build the ballroom?
+> 
+> Huang: We donated $25 million, not for President Trump's ballroom, for United States ballroom, because we believe it's such a beautiful symbol. The White House is such a beautiful symbol of the United States.
+> 
+> [...]
+>
 
 
 ## Links
