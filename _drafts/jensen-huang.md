@@ -69,7 +69,7 @@ Now he has the butt face of claiming that he only cares about the good of the na
 Huang, like many others, had no problem in pleasing Trump's administration for his personal gains.
 If there is any justice left in the United States, he must be punished.
 
-> Warnock: Thank you, Mr. Chair. Mr. Huang, you've known President Trump for a couple years. The Wall Street Journal reports that you first met in January 2025. A few months later, you attended a million dollar dinner with him at Mar-a-Lago. Mar-a-Lago, that must have been quite a million dollars. Last fall, your company donated $25 million, donated $25 million to President Trump's ballroom. And this year the president has made millions on Nvidia's stock. When your poor judgment costs you your job, the president who made millions on Nvidia made a deal to get you your job back. Why do you think that is, Mr. Huang? Why did the president of the United States take time out to make sure that the leader of a company got his job back?
+> Warnock: [...] Mr. Huang, you've known President Trump for a couple years. The Wall Street Journal reports that you first met in January 2025. A few months later, you attended a million dollar dinner with him at Mar-a-Lago. [...] Last fall, your company donated $25 million, [...] to President Trump's ballroom. And this year the president has made millions on Nvidia's stock. When your poor judgment costs you your job, the president who made millions on Nvidia made a deal to get you your job back. Why do you think that is, Mr. Huang? Why did the president of the United States take time out to make sure that the leader of a company got his job back?
 > 
 > Huang: First of all, he got no deal to get my job back. Second of all -
 > 
@@ -84,6 +84,12 @@ If there is any justice left in the United States, he must be punished.
 > [...]
 >
 
+## What now?
+
+Jensen Huang's reinstatement as CEO is the last in long series warning signals for Europe's digital sovereignty.
+Time and time again the US technological elite was happy to bribe Trump and ignore the destruction of democratic institutions.
+Now that they try to distance themself from the orange man.
+They were not trustworthy then and should never be trusted again.
 
 ## Links
 
