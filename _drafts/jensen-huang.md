@@ -91,6 +91,8 @@ Time and time again the US technological elite was happy to bribe Trump and igno
 Now that they try to distance themself from the orange man.
 They were not trustworthy then and should never be trusted again.
 
+[project-2025]: As of writing, the [project 2025 tracker](https://www.project2025.observer) ([copy](/assets/2026/jensen-huang/2026-12-06-Project-2025-Tracker.html)) reports 55 % completion.
+
 ## Links
 
 - [Full hearing by rhe US Senate Banking Committee](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls)
