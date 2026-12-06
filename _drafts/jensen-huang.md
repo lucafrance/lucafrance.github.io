@@ -93,7 +93,7 @@ They were not trustworthy then and should never be trusted again.
 
 ## Links
 
-- [Full hearing by rhe US Senate Banking Committee](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) ([copy](/assets/2026/jensen-huang/2026-12-06-Hearing-United-States-Committee-on-Banking.html))
+- [Full hearing by rhe US Senate Banking Committee](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls)
 - [Full hearing by the Associated Press (Youtube)](https://www.youtube.com/watch?v=d-jQsrSTNhY)
 - [Live coverage by the Associated Press](https://apnews.com/live/jensen-huang-nvidia-congress-news-updates-12-3-2026) ([copy](/assets/2026/jensen-huang/2026-12-06-APNews-Nvidia-CEO-Jensen-Huang-testifies-before-Congress.html))
 - [Full transcript by Tech Policy Press](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/) ([copy](/assets/2026/jensen-huang/2026-12-06-Tech-Policy-Press-Transcript-of-Nvidia-CEO-Jensen-Huangs-Testimony-Before-the-Senate-Banking-Committee.html))
