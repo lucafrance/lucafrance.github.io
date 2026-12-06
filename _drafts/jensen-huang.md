@@ -22,7 +22,7 @@ Senator Kennedy's comments have been [reproduced](https://www.ilpost.it/2026/12/
 Jensen Huang cannot claim innocent negligence unless you accept unbelievable levels of stupidity.
 If you refuse the premise that Jensen Huang is the impersonification of pure stupidity, the only logical consequence is his complete lack of integrity.
 
-His is unfit to lead any business of any importance and should not have been reinstated.
+He is unfit to lead any business of any importance and should not have been reinstated as CEO.
 
 > Kennedy: Let me ask you this. We have an attractive Chinese businesswoman, 20 years your junior, who's buying billions of dollars worth of Nvidia chips and technology. Nvidia is making a 75% profit margin on those chips. She's using that technology to run a data center or data centers whose main customers were Chinese companies listed as military, as Chinese military companies by the Department of Defense. And on top of that, she wants to have sex with you. That didn't raise any red flags.
 >
