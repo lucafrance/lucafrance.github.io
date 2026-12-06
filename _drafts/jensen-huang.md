@@ -17,7 +17,42 @@ Jensen Huang's reinstatement is a disgrace for Nvidia, the tech industry, and US
 
 ## Disregard for national security
 
-Kennedy's question.
+Senator Kennedy's comments have been [reproduced](https://www.ilpost.it/2026/12/04/domande-kennedy-huang-elvis-sole/) multiple times because of their memorability, but I believe the key of this message has been lost in the memes.
+
+Jensen Huang cannot claim innocent negligence unless you accept unbelievable levels of stupidity.
+If you refuse the premise that Jensen Huang is the impersonification of pure stupidity, the only logical consequence is his complete lack of integrity.
+
+His is unfit to lead any business of any importance and should not have been reinstated.
+
+> Kennedy: Let me ask you this. We have an attractive Chinese businesswoman, 20 years your junior, who's buying billions of dollars worth of Nvidia chips and technology. Nvidia is making a 75% profit margin on those chips. She's using that technology to run a data center or data centers whose main customers were Chinese companies listed as military, as Chinese military companies by the Department of Defense. And on top of that, she wants to have sex with you. That didn't raise any red flags.
+>
+> Huang: No red flags from our work with Megaspeed was ever raised to me, sir.
+> 
+> Kennedy: Are you aware that the Communist Party of China has a very sophisticated intelligence service?
+> 
+> Huang: I have learned about the MSS.
+> 
+> [...]
+>
+> Kennedy: [...] And were you aware that the Chinese intelligence services sometimes use intermediaries? They don't just send somebody to talk to you and they say, "I want to be your best friend. I'm a Chinese spy." It doesn't work that way, does it?
+> 
+> Huang: I did not believe -
+> 
+> Kennedy: And none of this raised a red flag.
+> 
+> Huang: I did not believe she was a spy. It did not raise a red flag.
+> 
+> Kennedy: Did you have your security services?
+> 
+> Huang: Clearly I should have been more careful.
+> 
+> Kennedy: Did you have your security services vet her?
+> 
+> Huang: I don't know if anybody vetted her, sir. I surely need to be more careful.
+> 
+> Kennedy: You believe you're this naive. I don't mean any disrespect, but do you think Elvis is still alive?
+> 
+> [...]
 
 ## Donald J. Trump
 
