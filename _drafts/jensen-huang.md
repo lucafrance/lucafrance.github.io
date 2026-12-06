@@ -61,7 +61,7 @@ They are not as meme-friendly as Kennedy's remarks, but are much more important 
 
 Some of Huang's most ludicrous answers were to Senator Warnock.
 Again, I refuse the premise that he is so spectacularly stupid as he claims.
-He knows the Trump's disregard for the rule of law.
+He knows about Trump's disregard for the rule of law.
 He knows Trumps's family got richer with Nvidia.
 He knows Trump interfered with Nvidia's board of directors to reinstate him.
 
