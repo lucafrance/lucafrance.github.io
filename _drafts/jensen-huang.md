@@ -65,7 +65,7 @@ He knows about Trump's disregard for the rule of law.
 He knows Trump's family got richer with Nvidia.
 He knows Trump interfered with Nvidia's board of directors to reinstate him.
 
-Now he has the ass-face of claiming[^faccia-culo] that he only cares about the good of the nation.
+Now he has the ass-face of claiming[^faccia-culo] that he only cares about the good of the country.
 Huang, like many others, had no problem pleasing Trump's administration for his personal gain.
 He deserves to be punished for his actions.
 
