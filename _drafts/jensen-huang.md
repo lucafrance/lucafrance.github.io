@@ -54,7 +54,7 @@ He is unfit to lead any business of any importance and should not have been rein
 > 
 > [...]
 
-## Jensen Huang is in bed with Donald Trump
+## Jensen Huang is colluding with Donald Trump
 
 Plenty of questions by the democratic senators were about Trump's interference in reinstating Huang as CEO.
 They are not as meme-friendly as Kennedy's remarks, but are much more important for democracy.
