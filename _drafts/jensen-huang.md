@@ -65,9 +65,11 @@ He knows the Trump's disregard for the rule of law.
 He knows Trumps's family got richer with Nvidia.
 He knows Trump interfered with Nvidia's board of directors to reinstate him.
 
-Now he has the butt face of claiming that he only cares about the good of the nation.
+Now he has the ass face of claiming[^faccia-culo] that he only cares about the good of the nation.
 Huang, like many others, had no problem in pleasing Trump's administration for his personal gains.
 If there is any justice left in the United States, he must be punished.
+
+[^faccia-culo]: This is an Italianism, I can't translate it properly to express my feelings.
 
 > Warnock: [...] Mr. Huang, you've known President Trump for a couple years. The Wall Street Journal reports that you first met in January 2025. A few months later, you attended a million dollar dinner with him at Mar-a-Lago. [...] Last fall, your company donated $25 million, [...] to President Trump's ballroom. And this year the president has made millions on Nvidia's stock. When your poor judgment costs you your job, the president who made millions on Nvidia made a deal to get you your job back. Why do you think that is, Mr. Huang? Why did the president of the United States take time out to make sure that the leader of a company got his job back?
 > 
