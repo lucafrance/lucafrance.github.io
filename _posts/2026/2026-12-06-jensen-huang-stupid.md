@@ -1,7 +1,7 @@
 ---
 title: Jensen Huang is not stupid
 tags: [English en, digital sovereignty]
-mastodon: 
+mastodon: https://mastodon.social/@lucafeu/117740484045556693
 ---
 
 Jensen Huang [testified before the US Senate](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) on December 3, 2026.
