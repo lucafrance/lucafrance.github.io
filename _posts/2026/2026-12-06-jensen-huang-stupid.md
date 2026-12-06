@@ -1,6 +1,6 @@
 ---
 title: Jensen Huang is not stupid
-tags: []
+tags: [English en, digital sovereignty]
 mastodon: 
 ---
 

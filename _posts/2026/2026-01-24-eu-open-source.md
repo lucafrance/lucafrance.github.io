@@ -1,6 +1,6 @@
 ---
 title: Open source culture is fundamental for a successful European tech industry 🇪🇺
-tags: [English en]
+tags: [English en, digital sovereignty]
 mastodon: https://mastodon.social/@lucafeu/115989135694058019
 ---
 
