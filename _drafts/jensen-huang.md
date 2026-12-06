@@ -11,13 +11,13 @@ More likely, he betrayed his country and completely disregards the rule of law.
 
 Jensen Huang's reinstatement is a disgrace for Nvidia, the tech industry, and US democracy[^rule-of-three].
 
-[^rule-of-three]: This wasn't an LLM artificially applying the rule of three; I see the disgrace in those three things in particular.
+[^rule-of-three]: This was not an LLM artificially applying the rule of three; I see the disgrace in those three things in particular.
 
 ## Jensen Huang has no integrity
 
-Senator Kennedy's comments have been [reproduced](https://www.ilpost.it/2026/12/04/domande-kennedy-huang-elvis-sole/) [multiple](https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments) [times](https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30) because of their memorability, but I believe the key of his message has been lost in the memes[^john-kennedy].
+Senator Kennedy's comments have been [reproduced](https://www.ilpost.it/2026/12/04/domande-kennedy-huang-elvis-sole/) [multiple](https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments) [times](https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30) because of their memorability, but I believe the key of his message got lost in the memes[^john-kennedy].
 
-[^john-kennedy]: Side note: John Kennedy was and remains a disgusting individual. The legitimacy of his remarks in the hearing, nor any quality he might have, can ever redeem [his fascist actions](https://apnews.com/article/donald-trump-bill-cassidy-impeachments-trump-impeachment-john-kennedy-8304c99799ed929afa13c058c95c5756).
+[^john-kennedy]: Side note: John Kennedy was and remains a disgusting individual. None of his potential qualities can ever redeem [his fascist actions](https://apnews.com/article/donald-trump-bill-cassidy-impeachments-trump-impeachment-john-kennedy-8304c99799ed929afa13c058c95c5756) ([copy](/assets/2026/jensen-huang/2026-12-06-AP-News-Louisianas-Cassidy-and-Kennedy-diverge-on-Trump-impeachment.html)).
 
 Jensen Huang cannot claim innocent negligence unless you accept unbelievable levels of stupidity.
 If you refuse the premise that Jensen Huang is the impersonification of pure stupidity, the only logical consequence is his complete lack of integrity.
@@ -54,10 +54,10 @@ He is unfit to lead any business of any importance and should not have been rein
 > 
 > [...]
 
-## Jensen Huang is in bed with Donald J. Trump
+## Jensen Huang is in bed with Donald Trump
 
-Plenty of questions by the Democrat senators were about Trump's interference in reinstating Huang as CEO.
-They are not meme-friendly as Kennedy's remarks, but are much more important for democracy.
+Plenty of questions by the democratic senators were about Trump's interference in reinstating Huang as CEO.
+They are not as meme-friendly as Kennedy's remarks, but are much more important for democracy.
 
 Some of Huang's most ludicrous answers were to Senator Warnock.
 Again, I refuse the premise that he is so spectacularly stupid as he claims.
@@ -65,9 +65,9 @@ He knows the Trump's disregard for the rule of law.
 He knows Trumps's family got richer with Nvidia.
 He knows Trump interfered with Nvidia's board of directors to reinstate him.
 
-Now he has the ass face of claiming[^faccia-culo] that he only cares about the good of the nation.
-Huang, like many others, had no problem in pleasing Trump's administration for his personal gains.
-If there is any justice left in the United States, he must be punished.
+Now he has the ass-face of claiming[^faccia-culo] that he only cares about the good of the nation.
+Huang, like many others, had no problem in pleasing Trump's administration for his personal gain.
+He deserves to be punished for his actions.
 
 [^faccia-culo]: This is an Italianism, I can't translate it properly to express my feelings.
 
@@ -77,7 +77,7 @@ If there is any justice left in the United States, he must be punished.
 > 
 > Warnock: President said that he made a deal. He said that he made a deal to get you your job back. I'm asking you, why do you think Donald Trump made a deal to get your job back? Why was that so important to him?
 > 
-> Huang: How about that? I can't say what's on President Trump's mind, but that you have to ask himself. However, I can tell you that he's proud of Nvidia. He believes that I'm the right CEO for Nvidia and he believes that this industry is really important to the United States. I didn't pay a million dollars to have dinner with him. I happened to be in Florida to receive the Edison Award. He heard about that. He invited me there because he was already having an event.
+> Huang: How about that? I can't say what's on President Trump's mind, but that you have to ask himself. However, I can tell you that he's proud of Nvidia. He believes that I'm the right CEO for Nvidia and he believes that this industry is really important to the United States. [...]
 > 
 > Warnock: Did your company donate $25 million to build the ballroom?
 > 
@@ -90,8 +90,7 @@ If there is any justice left in the United States, he must be punished.
 
 Jensen Huang's reinstatement as CEO is the last in long series warning signals for Europe's digital sovereignty.
 Time and time again the US technological elite was happy to bribe Trump and ignore the destruction of democratic institutions[^project-2025].
-Now that they try to distance themself from the orange man.
-They were not trustworthy then and should never be trusted again.
+Now they try to distance themself from the orange man; they were not trustworthy then and should never be trusted again.
 
 [^project-2025]: As of writing, the [project 2025 tracker](https://www.project2025.observer) ([copy](/assets/2026/jensen-huang/2026-12-06-Project-2025-Tracker.html)) reports 55 % completion.
 
