@@ -15,9 +15,9 @@ Jensen Huang's reinstatement is a disgrace for Nvidia, the tech industry, and US
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/d-jQsrSTNhY?si=g8uXFf0KlXoSrUNu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-## Disregard for national security
+## Jensen Huang has no integrity
 
-Senator Kennedy's comments have been [reproduced](https://www.ilpost.it/2026/12/04/domande-kennedy-huang-elvis-sole/) multiple times because of their memorability, but I believe the key of this message has been lost in the memes.
+Senator Kennedy's comments have been [reproduced](https://www.ilpost.it/2026/12/04/domande-kennedy-huang-elvis-sole/) [multiple](https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments) [times](https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30) because of their memorability, but I believe the key of this message has been lost in the memes.
 
 Jensen Huang cannot claim innocent negligence unless you accept unbelievable levels of stupidity.
 If you refuse the premise that Jensen Huang is the impersonification of pure stupidity, the only logical consequence is his complete lack of integrity.
