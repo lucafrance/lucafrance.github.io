@@ -24,17 +24,18 @@ It is easy to get lost in long iterations of slop-refinement, instead of touchin
 *[Uomo erba by Grieshaber Hap](https://www.europeana.eu/en/item/285/gam17728) - 1949 - Galleria d'Arte Moderna e Contemporanea di Torino - [CC BY](http://creativecommons.org/licenses/by/4.0)*
 {: refdef}
 
-On the other hand, thinking before acting has gotten more powerful with AI.
+On the other hand, LLMs drastically increase the set of available actions.
 LLMs can produce good enough or even high quality output for several tasks, if prompted adequately.
-Consequently, LLMs increases drastically the set of available actions.
 There is a significant productivity gain by balancing the human thinking to retain, and willfully choosing the actions to delegate to the LLM.
 
-Given this state of the world provided by the existence of LLMs, I see the following approaches to keep my work relevant.
+Given the existence of LLMs, I see the following approaches to keep my work relevant.
 
-1. Take time to learn what tools are available and experiment with what they enable.
-This applied to any kind of tool (AI or non-AI), and was a good approach even before LLMs.
+1. Remember to stop and think before acting, no matter how fast the world moves.
 
-2. As the technology improved, recognise where the edge of high quality human thinking remains and focus there.
+2. Keep learning which tools are available; take the time to experiment with what they enable.
+This was a good approach even before LLMs and applies to any kind of tool (AI or traditional).
+
+3. As the technology improves, recognise where the edge of high quality human thinking remains and focus there.
 Have the intellectual honesty of delegating more work to the LLM, when my effort is better spent somewhere else.
 
 ## Footnotes
