@@ -20,7 +20,7 @@ LLMs provide an illusion of productivity, which becomes a trap for the lack of t
 It is easy to get lost in long iterations of slop-refinement, instead of touching grass and thinking about what I am doing and why.
 
 {:refdef: style="text-align: center;"}
-![A painting of a man on the grass](/assets/2026/think-before-robot-act/uomo-erba.jpg){: width="70%" }<br>
+![A painting of a man touching grass](/assets/2026/think-before-robot-act/uomo-erba.jpg){: width="70%" }<br>
 *[Uomo erba by HAP Grieshaber](https://www.europeana.eu/en/item/285/gam17728) - 1949 - Galleria d'Arte Moderna e Contemporanea di Torino - [CC BY](http://creativecommons.org/licenses/by/4.0)*
 {: refdef}
 
