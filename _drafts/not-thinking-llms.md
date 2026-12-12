@@ -24,19 +24,8 @@ It is easier to get lost in long iterations of slop-refinement, instead of touch
 {: refdef}
 
 On the other hand, thinking before acting has gotten more powerful with AI technological improvements.
+The power of LLMs increases drastically the set of available actions.
 There are several tasks where LLMs can produce good enough or even high quality output if prompted adequately.
+Thinking before acting is now even more important.
+There is a significant productivity gain by balancing the human thinking to retain, and knowingly choosing the actions to delegate to the LLM.
 
-
-Now with LLMs this effect is even stronger.
-With LLMs it is easy to produce a lot of output which appears good but is low value.
-The LLM output increases the feeling of productivity while working on the wrong stuff.
-I find it easier to get lost in working for longer on the wrong stuff.
-
-On the other hand the effect of high quality thinking is much accentuated.
-A lot of task can be delegated to LLMs.
-By carefully choosing which task to delegate to the machine and which ones to keep to myself, I can be much more productive.
-
-As LLMs improve, I expect this effect to be even stronger.
-Task which are asy to delegate with little thinking will be delegated to the machine directly, not to me, nor any other human.
-Leading the LLMs in a smart way will be even more effective, because more and more tasks can be delegated.
-The value of high-quality human thinking which can't be easily offloaded to the machine will be even stronger.
