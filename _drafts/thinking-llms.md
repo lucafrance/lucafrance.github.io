@@ -4,8 +4,10 @@ tags: [English en, artificial intelligence AI large language models LLM]
 mastodon:
 ---
 
-
-The difference between low and high quality human thinking is accentuated with the advent of LLMs.
+I noticed that the difference between low-quality and high-quality human thinking has been accentuated with the advent of LLMs.
+There are plenty of task which are well suited to be delegated to an LLMs.
+With careful prompting there can be significant efficiency gains, for even mor high-quality human thinking.
+I argued in an [earlier blog post]({% post_url 2026/2026-11-24-thinking-good %}) about the virtue of thinking and the perils of acting without thinking.
 
 ## Working on the right stuff
 
@@ -27,7 +29,7 @@ The differentiating factor is the high quality human thinking.
 
 
 
-I argued in an [earlier blog post]({% post_url 2026/2026-11-24-thinking-good %}) about the virtue of thinking and the perils of acting without thinking.
+
 In particular, I was bothered by the temptation of acting without thinking.
 My motivation for the blog post is that the waste from lack of thinking has been exacerbated for me with the advent of LLMs.
 
