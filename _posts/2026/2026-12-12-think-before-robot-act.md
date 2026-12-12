@@ -1,7 +1,7 @@
 ---
 title: Think before you let the robot act
 excerpt: Acting without thinking is bad, actually.
-mastodon: 
+mastodon: https://mastodon.social/@lucafeu/117773088089332301
 ---
 
 Acting without thinking is bad, actually[^follow-up].
