@@ -4,56 +4,20 @@ tags: [English en, artificial intelligence AI large language models LLM]
 mastodon:
 ---
 
-I noticed that the difference between low-quality and high-quality human thinking has been accentuated with the advent of LLMs.
-There are plenty of task which are well suited to be delegated to an LLMs.
-With careful prompting there can be significant efficiency gains, for even mor high-quality human thinking.
-I argued in an [earlier blog post]({% post_url 2026/2026-11-24-thinking-good %}) about the virtue of thinking and the perils of acting without thinking.
-
-## Working on the right stuff
-
-Lack of thinking can lead to working on the wrong stuff.
-It takes longer to recognise that I am working on the wrong stuff, because the illusion of productivity is stronger.
-
-The preliminary thinking part of what you want to do and why is more important.
-
-## Working on the good stuff
-
-If low quality is expected, then it is easy and cheap to create lots of output with no low thinking.
-But then I am not needed.
-The differentiating factor is the high quality human thinking.
-
-
-
-
-
-
-
-
-
-In particular, I was bothered by the temptation of acting without thinking.
-My motivation for the blog post is that the waste from lack of thinking has been exacerbated for me with the advent of LLMs.
-
 I started embracing Microsoft Copilot at work.
 I noticed pattern of reaching out to LLMs without thinking.
 This was the motivation to write the blog post *Thinking is good, actually*.
 
 ## Thinking in the age of LLMs
 
-I have the instinct of acting without thinking.
-The problem is expanded by LLM.
-With vague prompts, LLM output looks impressive at a glance, but is useless.
-
 LLMs can generate so much output so fast, that it can give the feeling of productivity while only slop is being generated.
-The lack of thinking can continue for longer before being identified.
 
-I see two ways that acting without thinking is now more wasteful with LLMs.
 
-1. Fundamental issue: if I am working on the wrong stuff, LLM will keep helping me working on the wrong stuff.
-2. The LLM is only working that it has.
-  If you think while using the LLMs, you can identify when the output is poor quality due to lack of context.
-  You can then add the context to improve the output.
-  If there is no thinking, the context does not get added.
-  Keep working on output which can't improve, because part of the necessary input (given by your thinking) is missing.
+The LLM is only working that it has.
+If you think while using the LLMs, you can identify when the output is poor quality due to lack of context.
+You can then add the context to improve the output.
+If there is no thinking, the context does not get added.
+Keep working on output which can't improve, because part of the necessary input (given by your thinking) is missing.
 
 LLMs exacerbate the lack the human thinking.
 Any chatbot will be happy to answer a vague question with a long answer.
