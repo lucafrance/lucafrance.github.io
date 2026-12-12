@@ -7,12 +7,12 @@ mastodon:
 Acting without thinking is bad, actually[^follow-up].
 Part of being productive is thinking things through, then acting in the right way on the right stuff.
 Acting without thinking leads to working on the wrong stuff.
-By "wrong stuff" I mean stuff which is not valuable, or not valuable enough to justify the effort it requires.
+By *wrong stuff* I mean stuff which is not valuable, or not valuable enough to justify the effort it requires.
 
 [^follow-up]: Corollary to the fact that [thinking is good, actually]({% post_url 2026/2026-11-24-thinking-good %}).
 
 Large language models (LLMs) produce a lot of output with little mental effort and negligible cost.
-A LLM is happy to respond to vague instructions with abundant slop.
+An LLM is happy to respond to vague instructions with abundant slop.
 The sloppiness appears competent at first glance, but is recognisable if engaged with.
 
 Combine thinking without acting with the convenience of AI-slop, and you get a new kind of issue.
@@ -21,7 +21,7 @@ It is easy to get lost in long iterations of slop-refinement, instead of touchin
 
 {:refdef: style="text-align: center;"}
 ![A painting of a man on the grass](/assets/2026/think-before-robot-act/uomo-erba.jpg){: width="70%" }<br>
-*[Uomo erba by Grieshaber Hap](https://www.europeana.eu/en/item/285/gam17728) - 1949 - Galleria d'Arte Moderna e Contemporanea di Torino - [CC BY](http://creativecommons.org/licenses/by/4.0)*
+*[Uomo erba by HAP Grieshaber](https://www.europeana.eu/en/item/285/gam17728) - 1949 - Galleria d'Arte Moderna e Contemporanea di Torino - [CC BY](http://creativecommons.org/licenses/by/4.0)*
 {: refdef}
 
 On the other hand, LLMs drastically increase the set of available actions.
@@ -32,12 +32,12 @@ Given the existence of LLMs, their power, and their pitfalls[^three], I see the 
 
 1. Remember to stop and think before acting, no matter how fast the world moves.
 
-2. Keep learning which tools are available; take the time to experiment with what they enable.
+2. Keep learning which tools are available; take the time to experiment with them.
 This was a good approach even before LLMs and applies to any kind of tool (AI or traditional).
 
 3. As the technology improves, recognise where the edge of high-quality human thinking remains and focus there.
 Have the intellectual honesty to delegate more work to the LLM when my effort is better spent somewhere else.
 
-[^three]: Human generated-grouping of three, no LLM here.
+[^three]: Human-generated grouping of three, no LLM here.
 
 ## Footnotes
