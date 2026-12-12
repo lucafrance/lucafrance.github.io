@@ -24,9 +24,9 @@ It is easy to get lost in long iterations of slop-refinement, instead of touchin
 *[Uomo erba by Grieshaber Hap](https://www.europeana.eu/en/item/285/gam17728) - 1949 - Galleria d'Arte Moderna e Contemporanea di Torino - [CC BY](http://creativecommons.org/licenses/by/4.0)*
 {: refdef}
 
-On the other hand, thinking before acting has gotten more powerful with AI technological improvements.
-The power of LLMs increases drastically the set of available actions.
+On the other hand, thinking before acting has gotten more powerful with AI.
 LLMs can produce good enough or even high quality output for several tasks, if prompted adequately.
+Consequently, LLMs increases drastically the set of available actions.
 There is a significant productivity gain by balancing the human thinking to retain, and willfully choosing the actions to delegate to the LLM.
 
 Given this state of the world provided by the existence of LLMs, I see the following approaches to keep my work relevant.
