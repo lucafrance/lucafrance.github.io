@@ -7,7 +7,7 @@ mastodon:
 Acting without thinking is bad, actually[^follow-up].
 Part of being productive is thinking things through, then acting in the right way on the right stuff.
 Acting without thinking leads to working on the wrong stuff.
-By wrong stuff I mean working on stuff which is not valuable, or not valuable enough to justify the effort it requires.
+By "wrong stuff" I mean stuff which is not valuable, or not valuable enough to justify the effort it requires.
 
 [^follow-up]: Corollary to the fact that [thinking is good, actually]({% post_url 2026/2026-11-24-thinking-good %}).
 
