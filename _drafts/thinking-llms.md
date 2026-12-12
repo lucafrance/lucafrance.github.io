@@ -4,6 +4,29 @@ tags: [English en, artificial intelligence AI large language models LLM]
 mastodon:
 ---
 
+
+The difference between low and high quality human thinking is accentuated with the advent of LLMs.
+
+## Working on the right stuff
+
+Lack of thinking can lead to working on the wrong stuff.
+It takes longer to recognise that I am working on the wrong stuff, because the illusion of productivity is stronger.
+
+The preliminary thinking part of what you want to do and why is more important.
+
+## Working on the good stuff
+
+If low quality is expected, then it is easy and cheap to create lots of output with no low thinking.
+But then I am not needed.
+The differentiating factor is the high quality human thinking.
+
+
+
+
+
+
+
+
 I argued in an [earlier blog post]({% post_url 2026/2026-11-24-thinking-good %}) about the virtue of thinking and the perils of acting without thinking.
 In particular, I was bothered by the temptation of acting without thinking.
 My motivation for the blog post is that the waste from lack of thinking has been exacerbated for me with the advent of LLMs.
