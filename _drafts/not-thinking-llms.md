@@ -29,3 +29,11 @@ There are several tasks where LLMs can produce good enough or even high quality 
 Thinking before acting is now even more important.
 There is a significant productivity gain by balancing the human thinking to retain, and knowingly choosing the actions to delegate to the LLM.
 
+Given this state of the world provided by the existence of LLMs, I see the following approaches to keep my work relevant.
+
+1. Take time to learn what tools are available and experiment with what they enable.
+This applied to any kind of tool (AI or non-AI), and was a good approach even before LLMs.
+
+2. As the technology improved, recognise where the edge of high quality human thinking remains and focus there.
+Have the intellectual honesty of delegating more work to the LLM, when my effort is better spent somewhere else.
+
