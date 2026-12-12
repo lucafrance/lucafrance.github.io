@@ -25,10 +25,10 @@ It is easy to get lost in long iterations of slop-refinement, instead of touchin
 {: refdef}
 
 On the other hand, LLMs drastically increase the set of available actions.
-LLMs can produce good enough or even high quality output for several tasks, if prompted adequately.
+LLMs can produce good enough or even high-quality output for several tasks, if prompted adequately.
 There is a significant productivity gain by balancing the human thinking to retain, and willfully choosing the actions to delegate to the LLM.
 
-Given the existence of LLMs, I see the following approaches to keep my work relevant.
+Given the existence of LLMs, their power, and their pitfalls[^three], I see the following approaches to keep my work relevant.
 
 1. Remember to stop and think before acting, no matter how fast the world moves.
 
@@ -37,5 +37,7 @@ This was a good approach even before LLMs and applies to any kind of tool (AI or
 
 3. As the technology improves, recognise where the edge of high quality human thinking remains and focus there.
 Have the intellectual honesty of delegating more work to the LLM, when my effort is better spent somewhere else.
+
+[^three]: Human generated grouping of three, no LLM here.
 
 ## Footnotes
