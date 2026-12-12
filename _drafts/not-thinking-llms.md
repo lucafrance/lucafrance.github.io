@@ -8,18 +8,20 @@ Acting without thinking leads to working on the wrong stuff.
 By wrong stuff I mean working on stuff which is not valuable, or not valuable enough for the effort it requires.
 Part of being productive is thinking things through, then act in the right way on the right stuff.
 
-[^follow-up]: This is a corollary to the fact that [thinking is good, actually]({% post_url 2026/2026-11-24-thinking-good %}).
+[^follow-up]: Corollary to the fact that [thinking is good, actually]({% post_url 2026/2026-11-24-thinking-good %}).
 
 LLMs enable to produce a lot of output with little effort and negligible cost.
 A LLM is happy to respond to vague instructions with abundant slop.
 The sloppiness is recognisable if engaged with, but appears competent at a first glance.
 
-Combine the issue of thinking without acting with the convenience of AI-slop, and you got a new kind of issue.
+Combine thinking without acting with the convenience of AI-slop, and you got a new kind of issue.
 LLMs provide an illusion of productivity, which become a trap for the lack of thinking.
 It is easier to get lost in long iterations of slop-refinement, instead of touching grass and thinking about what I am doing and why.
 
-![A painting of a man on the grass](/assets/2026/think-before-robot-act/uomo-erba.jpg)
+{:refdef: style="text-align: center;"}
+![A painting of a man on the grass](/assets/2026/think-before-robot-act/uomo-erba.jpg){: width="70%" }<br>
 *[Uomo erba by Grieshaber Hap](https://www.europeana.eu/en/item/285/gam17728) - 1949 - Galleria d'Arte Moderna e Contemporanea di Torino - [CC BY](http://creativecommons.org/licenses/by/4.0)*
+{: refdef}
 
 Now with LLMs this effect is even stronger.
 With LLMs it is easy to produce a lot of output which appears good but is low value.
