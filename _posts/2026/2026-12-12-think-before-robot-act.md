@@ -1,6 +1,6 @@
 ---
 title: Think before you let the robot act
-excerpt: Acting without thinking is bad, actually. Part of being productive is thinking things through, then act in the right way on the right stuff. Acting without thinking leads to working on the wrong stuff. By wrong stuff I mean working on stuff which is not valuable, or not valuable enough to justify the effort it requires.
+excerpt: Acting without thinking is bad, actually.
 mastodon: 
 ---
 
