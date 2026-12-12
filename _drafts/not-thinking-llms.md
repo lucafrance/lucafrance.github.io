@@ -1,22 +1,23 @@
 ---
 title: Think before you let the robot act
+excerpt: Acting without thinking is bad, actually. Part of being productive is thinking things through, then act in the right way on the right stuff. Acting without thinking leads to working on the wrong stuff. By wrong stuff I mean working on stuff which is not valuable, or not valuable enough to justify the effort it requires.
 mastodon: 
 ---
 
 Acting without thinking is bad, actually[^follow-up].
 Part of being productive is thinking things through, then act in the right way on the right stuff.
 Acting without thinking leads to working on the wrong stuff.
-By wrong stuff I mean working on stuff which is not valuable, or not valuable enough for the effort it requires.
+By wrong stuff I mean working on stuff which is not valuable, or not valuable enough to justify the effort it requires.
 
 [^follow-up]: Corollary to the fact that [thinking is good, actually]({% post_url 2026/2026-11-24-thinking-good %}).
 
-LLMs produce a lot of output with little effort and negligible cost.
+Large language models (LLMs) produce a lot of output with little mental effort and negligible cost.
 A LLM is happy to respond to vague instructions with abundant slop.
 The sloppiness appears competent at a first glance, but is recognisable if engaged with.
 
 Combine thinking without acting with the convenience of AI-slop, and you got a new kind of issue.
 LLMs provide an illusion of productivity, which becomes a trap for the lack of thinking.
-It is easier to get lost in long iterations of slop-refinement, instead of touching grass and thinking about what I am doing and why.
+It is easy to get lost in long iterations of slop-refinement, instead of touching grass and thinking about what I am doing and why.
 
 {:refdef: style="text-align: center;"}
 ![A painting of a man on the grass](/assets/2026/think-before-robot-act/uomo-erba.jpg){: width="70%" }<br>
@@ -25,9 +26,8 @@ It is easier to get lost in long iterations of slop-refinement, instead of touch
 
 On the other hand, thinking before acting has gotten more powerful with AI technological improvements.
 The power of LLMs increases drastically the set of available actions.
-There are several tasks where LLMs can produce good enough or even high quality output if prompted adequately.
-Thinking before acting is now even more important.
-There is a significant productivity gain by balancing the human thinking to retain, and knowingly choosing the actions to delegate to the LLM.
+LLMs can produce good enough or even high quality output for several tasks, if prompted adequately.
+There is a significant productivity gain by balancing the human thinking to retain, and willfully choosing the actions to delegate to the LLM.
 
 Given this state of the world provided by the existence of LLMs, I see the following approaches to keep my work relevant.
 
@@ -37,3 +37,4 @@ This applied to any kind of tool (AI or non-AI), and was a good approach even be
 2. As the technology improved, recognise where the edge of high quality human thinking remains and focus there.
 Have the intellectual honesty of delegating more work to the LLM, when my effort is better spent somewhere else.
 
+## Footnotes
