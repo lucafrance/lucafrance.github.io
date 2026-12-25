@@ -1,3 +1,3 @@
 bundle install
-python scripts/precompute_tags.py
+& "$PSScriptRoot\update_tags.ps1"
 bundle exec jekyll serve --drafts
