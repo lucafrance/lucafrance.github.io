@@ -1,0 +1,773 @@
+[
+  {
+    "name": "English en",
+    "count": 51,
+    "posts": [
+      {
+        "title": "Think before you let the robot act",
+        "date": "2026-12-12",
+        "url": "/2026/12/12/think-before-robot-act.html"
+      },
+      {
+        "title": "Jensen Huang is not stupid",
+        "date": "2026-12-06",
+        "url": "/2026/12/06/jensen-huang-stupid.html"
+      },
+      {
+        "title": "Different ways to put Harvey balls in PowerPoint ⭘ ◔ ◑ ◕ ⬤",
+        "date": "2026-11-29",
+        "url": "/2026/11/29/harvey-ppt.html"
+      },
+      {
+        "title": "Thinking is good, actually",
+        "date": "2026-11-24",
+        "url": "/2026/11/24/thinking-good.html"
+      },
+      {
+        "title": "🌈 Slopstrap ✨",
+        "date": "2026-11-23",
+        "url": "/2026/11/23/slopstrap.html"
+      },
+      {
+        "title": "VS Code shortcuts in Obsidian",
+        "date": "2026-11-22",
+        "url": "/2026/11/22/vscode-shortcuts-obsidian.html"
+      },
+      {
+        "title": "How to remove the DRM from Kobo's ebooks",
+        "date": "2026-11-14",
+        "url": "/2026/11/14/remove-kobo-drm.html"
+      },
+      {
+        "title": "Work training be like",
+        "date": "2026-11-12",
+        "url": "/2026/11/12/work-training-be-like.html"
+      },
+      {
+        "title": "Make your chatbot use simple language",
+        "date": "2026-10-24",
+        "url": "/2026/10/24/chatbot-simple-language.html"
+      },
+      {
+        "title": "Syncing special Windows folders with Nextcloud instead of OneDrive",
+        "date": "2026-10-16",
+        "url": "/2026/10/16/special-folders-nextcloud.html"
+      },
+      {
+        "title": "Microsoft's approach to dark mode is a mess",
+        "date": "2026-10-04",
+        "url": "/2026/10/04/dark-mode-microsoft.html"
+      },
+      {
+        "title": "RenderCV is great",
+        "date": "2026-09-22",
+        "url": "/2026/09/22/rendercv.html"
+      },
+      {
+        "title": "AI won't fix your customer service",
+        "date": "2026-09-15",
+        "url": "/2026/09/15/ai-customer-service.html"
+      },
+      {
+        "title": "Comments on 'Basics of Personal Information Management: Finding the best tool(s)' by Karl Voit",
+        "date": "2026-09-01",
+        "url": "/2026/09/01/karl-voit-pim.html"
+      },
+      {
+        "title": "Absolute mode is the best mode",
+        "date": "2026-08-30",
+        "url": "/2026/08/30/absolute-mode.html"
+      },
+      {
+        "title": "Every dickover is a choice",
+        "date": "2026-08-23",
+        "url": "/2026/08/23/every-dickover-choice.html"
+      },
+      {
+        "title": "Wikipedia's page on the rule of three",
+        "date": "2026-08-21",
+        "url": "/2026/08/21/rule-of-three-wikipedia.html"
+      },
+      {
+        "title": "OpenRCT2 - Rainbow Summit beaten with 210 motion simulators and one chairlift",
+        "date": "2026-05-30",
+        "url": "/2026/05/30/rct-rainbow-summit-motion-simulator.html"
+      },
+      {
+        "title": "SSH basics on Windows 🖥️⚡🖥️",
+        "date": "2026-05-18",
+        "url": "/2026/05/18/ssh-windows.html"
+      },
+      {
+        "title": "Another way to replace VBA with Python 🐍",
+        "date": "2026-04-24",
+        "url": "/2026/04/24/matita-library.html"
+      },
+      {
+        "title": "How to run n8n locally on Windows",
+        "date": "2026-02-08",
+        "url": "/2026/02/08/n8n-windows.html"
+      },
+      {
+        "title": "Open source culture is fundamental for a successful European tech industry 🇪🇺",
+        "date": "2026-01-24",
+        "url": "/2026/01/24/eu-open-source.html"
+      },
+      {
+        "title": "How to properly turn bugs into features 🐛",
+        "date": "2025-12-20",
+        "url": "/2025/12/20/bugs-features.html"
+      },
+      {
+        "title": "AI safety matters because humanity matters",
+        "date": "2025-12-16",
+        "url": "/2025/12/16/ai-safety.html"
+      },
+      {
+        "title": "How to add custom icons to the footer in Jekyll’s Minima theme v3 🧪",
+        "date": "2025-08-14",
+        "url": "/2025/08/14/minima-custom-icons.html"
+      },
+      {
+        "title": "How to serve Ollama on your private network with Windows 11 🦙",
+        "date": "2025-08-07",
+        "url": "/2025/08/07/ollama-private-network.html"
+      },
+      {
+        "title": "Nexus added to scrum.wiki 🌟",
+        "date": "2025-08-05",
+        "url": "/2025/08/05/nexus-scrum-wiki.html"
+      },
+      {
+        "title": "Thinking is an illusion; and hard 🧠",
+        "date": "2025-07-23",
+        "url": "/2025/07/23/thinking-illusion-hard.html"
+      },
+      {
+        "title": "Launching scrum.wiki 🚀",
+        "date": "2025-07-11",
+        "url": "/2025/07/11/scrum-wiki.html"
+      },
+      {
+        "title": "Using environment variables with VBA 📄",
+        "date": "2025-04-05",
+        "url": "/2025/04/05/environ-vba.html"
+      },
+      {
+        "title": "The  metrics that Scrum requires you to use 🧑‍💻📈",
+        "date": "2025-02-22",
+        "url": "/2025/02/22/scrum-metrics.html"
+      },
+      {
+        "title": "How to Handle urgent work in Scrum with Kanban",
+        "date": "2025-01-05",
+        "url": "/2025/01/05/scrum-kanban-urgent-work.html"
+      },
+      {
+        "title": "How to fix Gmail blocking email from Hover",
+        "date": "2023-10-23",
+        "url": "/2023/10/23/hover-gmail.html"
+      },
+      {
+        "title": "How to enable the Print Screen key on a Logitech keyboard",
+        "date": "2023-03-10",
+        "url": "/2023/03/10/print-key-logitech.html"
+      },
+      {
+        "title": "How I mixed Johnny Decimal and Second Brain to organize my documents",
+        "date": "2023-02-23",
+        "url": "/2023/02/23/luca-decimal.html"
+      },
+      {
+        "title": "Visualizing r/place in Excel",
+        "date": "2023-01-20",
+        "url": "/2023/01/20/r-place-excel.html"
+      },
+      {
+        "title": "Obsidian versioning with git and GitHub",
+        "date": "2023-01-02",
+        "url": "/2023/01/02/obsidian-git.html"
+      },
+      {
+        "title": "The obstacle is the way by Ryan Holiday is shallow and uninspiring",
+        "date": "2022-09-14",
+        "url": "/2022/09/14/obstacle-is-the-way.html"
+      },
+      {
+        "title": "The Net by Irwin Winkler reminds us what the internet used to feel like",
+        "date": "2022-08-26",
+        "url": "/2022/08/26/the-net.html"
+      },
+      {
+        "title": "How I manage my CV with Markdown, Pandoc, Python, and LaTeX",
+        "date": "2022-08-18",
+        "url": "/2022/08/18/cv-markdown-pandoc-python-latex.html"
+      },
+      {
+        "title": "The first steps of a bitcoin wallet",
+        "date": "2022-08-11",
+        "url": "/2022/08/11/bitcoin-wallet.html"
+      },
+      {
+        "title": "How to scrape dynamic pages with Python and Selenium",
+        "date": "2022-07-29",
+        "url": "/2022/07/29/scraping-dynamic-pages.html"
+      },
+      {
+        "title": "How to add a cookie consent banner to a Jekyll website",
+        "date": "2022-03-26",
+        "url": "/2022/03/26/cookies-jekyll.html"
+      },
+      {
+        "title": "The benefit of heat sinks on a Pi-Hole, checked experimentally",
+        "date": "2022-03-14",
+        "url": "/2022/03/14/pihole-heat-sink.html"
+      },
+      {
+        "title": "What the Wolf from Pulp Fiction teaches us about project management",
+        "date": "2021-05-27",
+        "url": "/2021/05/27/the-wolf.html"
+      },
+      {
+        "title": "Distinguishing pairs of classes on MNIST and Fashion-MNIST with just one pixel",
+        "date": "2021-04-05",
+        "url": "/2021/04/05/mnist-pairwise-one-pixel.html"
+      },
+      {
+        "title": "The math behind the Wilcoxon signed-rank test explained well",
+        "date": "2020-12-01",
+        "url": "/2020/12/01/wilcoxon-explained-well.html"
+      },
+      {
+        "title": "How to cross-post your Medium stories to Jekyll with Python",
+        "date": "2020-11-21",
+        "url": "/2020/11/21/how-to-cross-post-your-medium-.html"
+      },
+      {
+        "title": "How to download your entire GOG-library with LGOGDownloader",
+        "date": "2020-10-30",
+        "url": "/2020/10/30/how-to-the-download-your-entir.html"
+      },
+      {
+        "title": "Should you learn VBA today?",
+        "date": "2020-10-23",
+        "url": "/2020/10/23/should-you-learn-vba-today-1a7.html"
+      },
+      {
+        "title": "Tab for a Cause is ineffective and you have better options",
+        "date": "2020-10-18",
+        "url": "/2020/10/18/tab-for-a-cause-is-ineffective.html"
+      }
+    ]
+  },
+  {
+    "name": "Windows",
+    "count": 10,
+    "posts": [
+      {
+        "title": "Different ways to put Harvey balls in PowerPoint ⭘ ◔ ◑ ◕ ⬤",
+        "date": "2026-11-29",
+        "url": "/2026/11/29/harvey-ppt.html"
+      },
+      {
+        "title": "How to remove the DRM from Kobo's ebooks",
+        "date": "2026-11-14",
+        "url": "/2026/11/14/remove-kobo-drm.html"
+      },
+      {
+        "title": "Syncing special Windows folders with Nextcloud instead of OneDrive",
+        "date": "2026-10-16",
+        "url": "/2026/10/16/special-folders-nextcloud.html"
+      },
+      {
+        "title": "How to close your laptop",
+        "date": "2026-09-06",
+        "url": "/2026/09/06/how-to-close-your-laptop.html"
+      },
+      {
+        "title": "SSH basics on Windows 🖥️⚡🖥️",
+        "date": "2026-05-18",
+        "url": "/2026/05/18/ssh-windows.html"
+      },
+      {
+        "title": "Another way to replace VBA with Python 🐍",
+        "date": "2026-04-24",
+        "url": "/2026/04/24/matita-library.html"
+      },
+      {
+        "title": "How to run n8n locally on Windows",
+        "date": "2026-02-08",
+        "url": "/2026/02/08/n8n-windows.html"
+      },
+      {
+        "title": "How to serve Ollama on your private network with Windows 11 🦙",
+        "date": "2025-08-07",
+        "url": "/2025/08/07/ollama-private-network.html"
+      },
+      {
+        "title": "How to enable the Print Screen key on a Logitech keyboard",
+        "date": "2023-03-10",
+        "url": "/2023/03/10/print-key-logitech.html"
+      },
+      {
+        "title": "Come aggiungere i caratteri mancanti dalla tastiera italiana su Windows 10 (~\\`È)",
+        "date": "2020-10-05",
+        "url": "/2020/10/05/come-aggiungere-i-caratteri-ma.html"
+      }
+    ]
+  },
+  {
+    "name": "artificial intelligence AI large language models LLM",
+    "count": 8,
+    "posts": [
+      {
+        "title": "Think before you let the robot act",
+        "date": "2026-12-12",
+        "url": "/2026/12/12/think-before-robot-act.html"
+      },
+      {
+        "title": "🌈 Slopstrap ✨",
+        "date": "2026-11-23",
+        "url": "/2026/11/23/slopstrap.html"
+      },
+      {
+        "title": "Make your chatbot use simple language",
+        "date": "2026-10-24",
+        "url": "/2026/10/24/chatbot-simple-language.html"
+      },
+      {
+        "title": "AI won't fix your customer service",
+        "date": "2026-09-15",
+        "url": "/2026/09/15/ai-customer-service.html"
+      },
+      {
+        "title": "Absolute mode is the best mode",
+        "date": "2026-08-30",
+        "url": "/2026/08/30/absolute-mode.html"
+      },
+      {
+        "title": "AI safety matters because humanity matters",
+        "date": "2025-12-16",
+        "url": "/2025/12/16/ai-safety.html"
+      },
+      {
+        "title": "How to serve Ollama on your private network with Windows 11 🦙",
+        "date": "2025-08-07",
+        "url": "/2025/08/07/ollama-private-network.html"
+      },
+      {
+        "title": "Thinking is an illusion; and hard 🧠",
+        "date": "2025-07-23",
+        "url": "/2025/07/23/thinking-illusion-hard.html"
+      }
+    ]
+  },
+  {
+    "name": "Python",
+    "count": 7,
+    "posts": [
+      {
+        "title": "Another way to replace VBA with Python 🐍",
+        "date": "2026-04-24",
+        "url": "/2026/04/24/matita-library.html"
+      },
+      {
+        "title": "Visualizing r/place in Excel",
+        "date": "2023-01-20",
+        "url": "/2023/01/20/r-place-excel.html"
+      },
+      {
+        "title": "How I manage my CV with Markdown, Pandoc, Python, and LaTeX",
+        "date": "2022-08-18",
+        "url": "/2022/08/18/cv-markdown-pandoc-python-latex.html"
+      },
+      {
+        "title": "How to scrape dynamic pages with Python and Selenium",
+        "date": "2022-07-29",
+        "url": "/2022/07/29/scraping-dynamic-pages.html"
+      },
+      {
+        "title": "The benefit of heat sinks on a Pi-Hole, checked experimentally",
+        "date": "2022-03-14",
+        "url": "/2022/03/14/pihole-heat-sink.html"
+      },
+      {
+        "title": "Distinguishing pairs of classes on MNIST and Fashion-MNIST with just one pixel",
+        "date": "2021-04-05",
+        "url": "/2021/04/05/mnist-pairwise-one-pixel.html"
+      },
+      {
+        "title": "How to cross-post your Medium stories to Jekyll with Python",
+        "date": "2020-11-21",
+        "url": "/2020/11/21/how-to-cross-post-your-medium-.html"
+      }
+    ]
+  },
+  {
+    "name": "data",
+    "count": 5,
+    "posts": [
+      {
+        "title": "Visualizing r/place in Excel",
+        "date": "2023-01-20",
+        "url": "/2023/01/20/r-place-excel.html"
+      },
+      {
+        "title": "How to scrape dynamic pages with Python and Selenium",
+        "date": "2022-07-29",
+        "url": "/2022/07/29/scraping-dynamic-pages.html"
+      },
+      {
+        "title": "The benefit of heat sinks on a Pi-Hole, checked experimentally",
+        "date": "2022-03-14",
+        "url": "/2022/03/14/pihole-heat-sink.html"
+      },
+      {
+        "title": "Distinguishing pairs of classes on MNIST and Fashion-MNIST with just one pixel",
+        "date": "2021-04-05",
+        "url": "/2021/04/05/mnist-pairwise-one-pixel.html"
+      },
+      {
+        "title": "The math behind the Wilcoxon signed-rank test explained well",
+        "date": "2020-12-01",
+        "url": "/2020/12/01/wilcoxon-explained-well.html"
+      }
+    ]
+  },
+  {
+    "name": "Microsoft Office",
+    "count": 5,
+    "posts": [
+      {
+        "title": "Different ways to put Harvey balls in PowerPoint ⭘ ◔ ◑ ◕ ⬤",
+        "date": "2026-11-29",
+        "url": "/2026/11/29/harvey-ppt.html"
+      },
+      {
+        "title": "Microsoft's approach to dark mode is a mess",
+        "date": "2026-10-04",
+        "url": "/2026/10/04/dark-mode-microsoft.html"
+      },
+      {
+        "title": "Another way to replace VBA with Python 🐍",
+        "date": "2026-04-24",
+        "url": "/2026/04/24/matita-library.html"
+      },
+      {
+        "title": "Using environment variables with VBA 📄",
+        "date": "2025-04-05",
+        "url": "/2025/04/05/environ-vba.html"
+      },
+      {
+        "title": "Should you learn VBA today?",
+        "date": "2020-10-23",
+        "url": "/2020/10/23/should-you-learn-vba-today-1a7.html"
+      }
+    ]
+  },
+  {
+    "name": "Scrum",
+    "count": 5,
+    "posts": [
+      {
+        "title": "How to properly turn bugs into features 🐛",
+        "date": "2025-12-20",
+        "url": "/2025/12/20/bugs-features.html"
+      },
+      {
+        "title": "Nexus added to scrum.wiki 🌟",
+        "date": "2025-08-05",
+        "url": "/2025/08/05/nexus-scrum-wiki.html"
+      },
+      {
+        "title": "Launching scrum.wiki 🚀",
+        "date": "2025-07-11",
+        "url": "/2025/07/11/scrum-wiki.html"
+      },
+      {
+        "title": "The  metrics that Scrum requires you to use 🧑‍💻📈",
+        "date": "2025-02-22",
+        "url": "/2025/02/22/scrum-metrics.html"
+      },
+      {
+        "title": "How to Handle urgent work in Scrum with Kanban",
+        "date": "2025-01-05",
+        "url": "/2025/01/05/scrum-kanban-urgent-work.html"
+      }
+    ]
+  },
+  {
+    "name": "Excel",
+    "count": 4,
+    "posts": [
+      {
+        "title": "Another way to replace VBA with Python 🐍",
+        "date": "2026-04-24",
+        "url": "/2026/04/24/matita-library.html"
+      },
+      {
+        "title": "Using environment variables with VBA 📄",
+        "date": "2025-04-05",
+        "url": "/2025/04/05/environ-vba.html"
+      },
+      {
+        "title": "Visualizing r/place in Excel",
+        "date": "2023-01-20",
+        "url": "/2023/01/20/r-place-excel.html"
+      },
+      {
+        "title": "Should you learn VBA today?",
+        "date": "2020-10-23",
+        "url": "/2020/10/23/should-you-learn-vba-today-1a7.html"
+      }
+    ]
+  },
+  {
+    "name": "project management",
+    "count": 4,
+    "posts": [
+      {
+        "title": "How to properly turn bugs into features 🐛",
+        "date": "2025-12-20",
+        "url": "/2025/12/20/bugs-features.html"
+      },
+      {
+        "title": "The  metrics that Scrum requires you to use 🧑‍💻📈",
+        "date": "2025-02-22",
+        "url": "/2025/02/22/scrum-metrics.html"
+      },
+      {
+        "title": "How to Handle urgent work in Scrum with Kanban",
+        "date": "2025-01-05",
+        "url": "/2025/01/05/scrum-kanban-urgent-work.html"
+      },
+      {
+        "title": "What the Wolf from Pulp Fiction teaches us about project management",
+        "date": "2021-05-27",
+        "url": "/2021/05/27/the-wolf.html"
+      }
+    ]
+  },
+  {
+    "name": "homelab",
+    "count": 3,
+    "posts": [
+      {
+        "title": "Syncing special Windows folders with Nextcloud instead of OneDrive",
+        "date": "2026-10-16",
+        "url": "/2026/10/16/special-folders-nextcloud.html"
+      },
+      {
+        "title": "SSH basics on Windows 🖥️⚡🖥️",
+        "date": "2026-05-18",
+        "url": "/2026/05/18/ssh-windows.html"
+      },
+      {
+        "title": "How to run n8n locally on Windows",
+        "date": "2026-02-08",
+        "url": "/2026/02/08/n8n-windows.html"
+      }
+    ]
+  },
+  {
+    "name": "italiano it",
+    "count": 3,
+    "posts": [
+      {
+        "title": "Serve una traduzione italiana di \"dickover\"",
+        "date": "2026-08-22",
+        "url": "/2026/08/22/traduzione-italiana-dickover.html"
+      },
+      {
+        "title": "Come liberarsi delle email senza dichiarare la bancarotta 📧📉",
+        "date": "2025-01-25",
+        "url": "/2025/01/25/bancarotta-email.html"
+      },
+      {
+        "title": "Come aggiungere i caratteri mancanti dalla tastiera italiana su Windows 10 (~\\`È)",
+        "date": "2020-10-05",
+        "url": "/2020/10/05/come-aggiungere-i-caratteri-ma.html"
+      }
+    ]
+  },
+  {
+    "name": "Jekyll",
+    "count": 3,
+    "posts": [
+      {
+        "title": "How to add custom icons to the footer in Jekyll’s Minima theme v3 🧪",
+        "date": "2025-08-14",
+        "url": "/2025/08/14/minima-custom-icons.html"
+      },
+      {
+        "title": "How to add a cookie consent banner to a Jekyll website",
+        "date": "2022-03-26",
+        "url": "/2022/03/26/cookies-jekyll.html"
+      },
+      {
+        "title": "How to cross-post your Medium stories to Jekyll with Python",
+        "date": "2020-11-21",
+        "url": "/2020/11/21/how-to-cross-post-your-medium-.html"
+      }
+    ]
+  },
+  {
+    "name": "personal information management PIM personal knowledge management PKM",
+    "count": 3,
+    "posts": [
+      {
+        "title": "Comments on 'Basics of Personal Information Management: Finding the best tool(s)' by Karl Voit",
+        "date": "2026-09-01",
+        "url": "/2026/09/01/karl-voit-pim.html"
+      },
+      {
+        "title": "How I mixed Johnny Decimal and Second Brain to organize my documents",
+        "date": "2023-02-23",
+        "url": "/2023/02/23/luca-decimal.html"
+      },
+      {
+        "title": "Obsidian versioning with git and GitHub",
+        "date": "2023-01-02",
+        "url": "/2023/01/02/obsidian-git.html"
+      }
+    ]
+  },
+  {
+    "name": "statistics",
+    "count": 3,
+    "posts": [
+      {
+        "title": "The benefit of heat sinks on a Pi-Hole, checked experimentally",
+        "date": "2022-03-14",
+        "url": "/2022/03/14/pihole-heat-sink.html"
+      },
+      {
+        "title": "Distinguishing pairs of classes on MNIST and Fashion-MNIST with just one pixel",
+        "date": "2021-04-05",
+        "url": "/2021/04/05/mnist-pairwise-one-pixel.html"
+      },
+      {
+        "title": "The math behind the Wilcoxon signed-rank test explained well",
+        "date": "2020-12-01",
+        "url": "/2020/12/01/wilcoxon-explained-well.html"
+      }
+    ]
+  },
+  {
+    "name": "VBA",
+    "count": 3,
+    "posts": [
+      {
+        "title": "Another way to replace VBA with Python 🐍",
+        "date": "2026-04-24",
+        "url": "/2026/04/24/matita-library.html"
+      },
+      {
+        "title": "Using environment variables with VBA 📄",
+        "date": "2025-04-05",
+        "url": "/2025/04/05/environ-vba.html"
+      },
+      {
+        "title": "Should you learn VBA today?",
+        "date": "2020-10-23",
+        "url": "/2020/10/23/should-you-learn-vba-today-1a7.html"
+      }
+    ]
+  },
+  {
+    "name": "curriculum vitae CV resume",
+    "count": 2,
+    "posts": [
+      {
+        "title": "RenderCV is great",
+        "date": "2026-09-22",
+        "url": "/2026/09/22/rendercv.html"
+      },
+      {
+        "title": "How I manage my CV with Markdown, Pandoc, Python, and LaTeX",
+        "date": "2022-08-18",
+        "url": "/2022/08/18/cv-markdown-pandoc-python-latex.html"
+      }
+    ]
+  },
+  {
+    "name": "dickover",
+    "count": 2,
+    "posts": [
+      {
+        "title": "Every dickover is a choice",
+        "date": "2026-08-23",
+        "url": "/2026/08/23/every-dickover-choice.html"
+      },
+      {
+        "title": "Serve una traduzione italiana di \"dickover\"",
+        "date": "2026-08-22",
+        "url": "/2026/08/22/traduzione-italiana-dickover.html"
+      }
+    ]
+  },
+  {
+    "name": "digital sovereignty",
+    "count": 2,
+    "posts": [
+      {
+        "title": "Jensen Huang is not stupid",
+        "date": "2026-12-06",
+        "url": "/2026/12/06/jensen-huang-stupid.html"
+      },
+      {
+        "title": "Open source culture is fundamental for a successful European tech industry 🇪🇺",
+        "date": "2026-01-24",
+        "url": "/2026/01/24/eu-open-source.html"
+      }
+    ]
+  },
+  {
+    "name": "humour",
+    "count": 2,
+    "posts": [
+      {
+        "title": "Work training be like",
+        "date": "2026-11-12",
+        "url": "/2026/11/12/work-training-be-like.html"
+      },
+      {
+        "title": "Wikipedia's page on the rule of three",
+        "date": "2026-08-21",
+        "url": "/2026/08/21/rule-of-three-wikipedia.html"
+      }
+    ]
+  },
+  {
+    "name": "movies",
+    "count": 2,
+    "posts": [
+      {
+        "title": "The Net by Irwin Winkler reminds us what the internet used to feel like",
+        "date": "2022-08-26",
+        "url": "/2022/08/26/the-net.html"
+      },
+      {
+        "title": "What the Wolf from Pulp Fiction teaches us about project management",
+        "date": "2021-05-27",
+        "url": "/2021/05/27/the-wolf.html"
+      }
+    ]
+  },
+  {
+    "name": "Obsidian",
+    "count": 2,
+    "posts": [
+      {
+        "title": "VS Code shortcuts in Obsidian",
+        "date": "2026-11-22",
+        "url": "/2026/11/22/vscode-shortcuts-obsidian.html"
+      },
+      {
+        "title": "Obsidian versioning with git and GitHub",
+        "date": "2023-01-02",
+        "url": "/2023/01/02/obsidian-git.html"
+      }
+    ]
+  }
+]
