@@ -104,6 +104,7 @@ exclude:
   - /*.ps1
   - Gemfile
   - Gemfile.lock
+  - scripts/
 
 # Use the "post" layout for all posts without having to specify it every time
 defaults:
