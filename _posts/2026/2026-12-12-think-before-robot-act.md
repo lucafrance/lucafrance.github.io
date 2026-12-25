@@ -1,6 +1,7 @@
 ---
 title: Think before you let the robot act
 excerpt: Acting without thinking is bad, actually.
+tags: [English en, artificial intelligence AI large language models LLM]
 mastodon: https://mastodon.social/@lucafeu/117773088089332301
 ---
 
