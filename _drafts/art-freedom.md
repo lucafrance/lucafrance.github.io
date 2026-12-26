@@ -38,6 +38,10 @@ As long as it clear that that a performance is fictional, one is free to take as
 They might not like it, but they must respect it.
 Example of Mark Zuckerberg and The Social Network.
 
+> Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers.
+> 
+> Article 19 from the *Universal Declaration of Human Rights*
+
 Elisabeth probably doesn't care.
 Even if Holmes cared, and even she were a person worth respect, there would be no fault in *The Dropout*.
 We can't know, because she is dishonest.
