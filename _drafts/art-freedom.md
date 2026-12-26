@@ -52,11 +52,10 @@ Being a public persona comes with the price of being potentially satirised on.
 
 It is true that *The Dropout* influences how people see Elisabeth.
 There are people watched the series and associate Amanda's portrayal as a truthful representation of Elisabeth.
+Something similar happened in 2010 with *The Social Network*, directed by David Fincher and Jesse Eisenberg in the role of Mark Zuckerberg.
+I did not watch *The Dropout*, but I watched *The Social Network*.
+Some people watch *The Social Network* and probably expect the private persona of Marc Zuckerberg looks like 
 
-Only requirement, don't pretend to present the fiction as fact
-As long as it clear that that a performance is fictional, one is free to take as many artistic liberties as they want.
-They might not like it, but they must respect it.
-Example of Mark Zuckerberg and The Social Network.
 
 Elisabeth probably doesn't care.
 Even if Holmes cared, and even she were a person worth respect, there would be no fault in *The Dropout*.
