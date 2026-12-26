@@ -59,4 +59,7 @@ Even if Zuckerberg did not deserve it (he does), it is his problem to deal with 
 In general, every fictional representation of real life or events is free.
 The only issue is if someone maliciously communicates fiction as facts.
 
+The case of Elisabeth Holmes is particularly interesting because she probably isn't hurt from *The Dropout*, she just cares about being portrayed as a victim.
+Her entire life is a performance, therefore one cannot be sure about anything she says.
+
 ## Footnotes
