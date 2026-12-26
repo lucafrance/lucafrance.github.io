@@ -36,11 +36,3 @@ There are so many levels of uncertainty , that they can't be processed during a 
 This is something that keeps getting me thinking again and again about the movie.
 There is so much to process, that some things can be realised only afterwards.
 
-## Freedom of the art
-
-A big portion of the movie is the impact of Seyfried's interpretation in *The Dropout* on Holmes' public perception.
-I am skeptical that Holmes actually cares about her public perception.
-Even if Holmes cared, and even she were a person worth respect, there would be no fault in *The Dropout*.
-Art is free.
-As long as it clear that that a performance is fictional, one is free to take as many artistic liberties as they want.
-They might not like it, but they must respect it.
