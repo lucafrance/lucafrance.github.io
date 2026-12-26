@@ -47,19 +47,16 @@ As long as there is no pretence of factual accuracy, a dramatised interpretation
 >
 > Article 19 from the [*Universal Declaration of Human Rights*](https://www.ohchr.org/en/human-rights/universal-declaration/translations/english)
 
-Elisabeth does not need like it, but it needs to accept.
+Amanda is right in *You can see everything* that it is not her task to instruct the public about the difference of dramatisations and real life.
 Being a public persona comes with the price of being potentially satirised on.
+There is an argument that Elisabeth deserves to be judged just for her actual crimes, not for the dramatised version of them.
+As a public figure, she still has to deal with the impact of *The Dropout* in her life, whether she deserves it or not (she does).
+She does not have to like it, but the freedom of the art prevails on her feelings (if she has any).
 
-It is true that *The Dropout* influences how people see Elisabeth.
-There are people watched the series and associate Amanda's portrayal as a truthful representation of Elisabeth.
-Something similar happened in 2010 with *The Social Network*, directed by David Fincher and Jesse Eisenberg in the role of Mark Zuckerberg.
-I did not watch *The Dropout*, but I watched *The Social Network*.
-Some people watch *The Social Network* and probably expect the private persona of Marc Zuckerberg looks like 
-
-
-Elisabeth probably doesn't care.
-Even if Holmes cared, and even she were a person worth respect, there would be no fault in *The Dropout*.
-We can't know, because she is dishonest.
-The impossibility of knowing 
+*The Dropout* and *You can see everything* are not unique in influencing the public perception of the people they portray.
+In 2010 *The Social Network*, directed by David Fincher, showed an unfavourable portrayal of Mark Zuckerberg.
+Even if Zuckerberg did not deserve it (he does), it is his problem to deal with the consequences.
+In general, every fictional representation of real life or events is free.
+The only issue is if someone maliciously communicates fiction as facts.
 
 ## Footnotes
