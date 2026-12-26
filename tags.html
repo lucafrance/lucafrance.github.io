@@ -3,14 +3,29 @@ layout: page
 title: 🏷️ Tags
 ---
 
-<h2>🏷️ All tags</h2>
-<ul id="tag-index">
+<h2>🏷️ Posts by language</h2>
+<ul id="language-tag-index">
   {% for tag in site.data.sorted_tags %}
-    <li>
-      <a href="#{{ tag.name }}">{{ tag.name }} ({{ tag.count }})</a>
-    </li>
+    {% if tag.name == "English en" or tag.name == "italiano it" %}
+      <li>
+        <a href="#{{ tag.name }}">{{ tag.name }} ({{ tag.count }})</a>
+      </li>
+    {% endif %}
   {% endfor %}
 </ul>
+
+<h2>🏷️ Posts by topic</h2>
+<ul id="tag-index">
+  {% for tag in site.data.sorted_tags %}
+    {% unless tag.name == "English en" or tag.name == "italiano it" %}
+      <li>
+        <a href="#{{ tag.name }}">{{ tag.name }} ({{ tag.count }})</a>
+      </li>
+    {% endunless %}
+  {% endfor %}
+</ul>
+
+<h2>🏷️ All posts by tag</h2>
 
 <div id="tag-details">
   {% for tag in site.data.sorted_tags %}
