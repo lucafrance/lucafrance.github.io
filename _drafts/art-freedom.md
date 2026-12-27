@@ -1,6 +1,6 @@
 ---
 title: "\"You can see everything\" and the freedom of art"
-tags: []
+tags: [English en, movies]
 mastodon: 
 ---
 
