@@ -25,10 +25,11 @@ She is an inscrutable character, because her entire public persona is a performa
 We can't be sure that she even actually cares about *The Dropout*, that might be just part of the manipulation in portraying herself as a victim.
 
 Fielder and Oppenheim did a great job in communicating the ambiguity of the situation.
-The documentary clearly communicates the multiple filters through which we get unreliable information:
+There are multiple filters in the documentary delivering us unreliable information:
 - The general deception by Elisabeth Holmes and Billy Evans.
 - The interactions of Fielder with Holmes and Evans.
-- The choices by Fielder and Oppenheim on what and how to present it in the movie.
+- The artistic choices by Fielder and Oppenheim on what and how to present.
+- The production choices by A24.
 
 Having Seyfried re-enacting the scenes which couldn't be shot was a brilliant choice, because it fits thematically with the unease atmosphere of the documentary.
 The same person criticised by Holmes for her fictional portrayal, is the one portraying Holmes complaining about someone else portraying her unfavourably.
