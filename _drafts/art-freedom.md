@@ -1,5 +1,5 @@
 ---
-title: "\"You can see everything\" and the freedom of the art"
+title: "\"You can see everything\" and the freedom of art"
 tags: []
 mastodon: 
 ---
