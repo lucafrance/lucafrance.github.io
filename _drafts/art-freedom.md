@@ -7,8 +7,8 @@ mastodon:
 **SPOILER ALERT Spoilers for *You can see everything* (2026), directed by Nathan Fielder and Lance Oppenheim.**
 
 A recurring theme in *You can see everything* is the impact of [*The Dropout* series](https://press.hulu.com/shows/the-dropout/)[^hulu-press-release-the-dropout] on Elisabeth Holmes' public perception.
-In Fielder's recollection of his conversation with Holmes in prison, Holmes claims receiving a harsher treatment because of the series.
-Amanda Seyfried, who portrayed Holmes in *The Dropout* and joins the movie halfway, addresses the criticism and defends her performance.
+In Fielder's recollection of his conversation with Holmes in prison, she claims receiving a harsher treatment because of the series.
+Amanda Seyfried, who portrayed Holmes in *The Dropout* and joins the documentary halfway, addresses the criticism and defends her performance.
 Seyfried is right.
 
 [^hulu-press-release-the-dropout]: [page copy](/assets/2026/you-can-see-everything/hulu-press-release-the-dropout.html)
@@ -16,7 +16,8 @@ Seyfried is right.
 Seyfried claims that even though she did not repeat verbatim the same words as Holmes in the series, her actions in real life showed the same kind of intend.
 I believe Seyfried's defence is even stronger: it doesn't matter what Elisabeth actually said or intended at any moment.
 You could have a scene where Elisabeth turns into a werewolf and eats the heart of Theranos' investors; it would still be a legitimate portrayal.
-The authors of *The Dropout* never had the pretence of any factual accuracy, they are free to include as many artistic licenses as they please.
+The only issue would be if someone were trying to maliciously present false events as facts.
+The authors of *The Dropout* never had the pretence of factual accuracy, they are free to include as many artistic licenses as they please.
 Art is free, even if public figures like Holmes don't like it.
 
 {:refdef: style="text-align: center;"}
@@ -25,7 +26,6 @@ Cropped version of [509306865DH00013_TechCrunch](https://www.flickr.com/photos/t
 {: refdef}
 
 
-The only issue would be if someone were trying to maliciously present false events as facts.
 *You can see everything* is also interesting precisely because it is impossible to provide a truthful representation of Holmes.
 She is an inscrutable character, because her entire public persona is a performance.
 We can't even be sure that she actually cares about *The Dropout*, that might be just part of the manipulation in portraying herself as a victim.
