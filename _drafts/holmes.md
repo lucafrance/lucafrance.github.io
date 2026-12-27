@@ -22,17 +22,9 @@ No standard brain would make such a decision, I wanted to know what she was tryi
 [^seven-hours]: I also listened to his [seven hours scene-by-scene]((https://www.patreon.com/YMS/posts/you-can-see-by-179079259)) dissection of the movie and loved every minute of it.
 
 
-## There is something we can't see
+## the victims are the children and the patients, not Holmes
 
-We are watching the story filtered through multiple levels.
+## The importance of transparency in journalism
 
-- the general dishonesty of Elisabeth Holmes and Billy Evans,
-- the artistic reenactments with Amanda Seyfried,
-- the interactions of Nathan Fielder with the interviewees,
-- the editing by Lance Oppenheimer and Nathan Fielder himself,
-- the production needs of A24, which might have influenced what to include in the documentary.
-
-There are so many levels of uncertainty , that they can't be processed during a first watch.
-This is something that keeps getting me thinking again and again about the movie.
-There is so much to process, that some things can be realised only afterwards.
-
+Holmes and Evans don't have recording of the interview or they have it and is not favourable, otherwise they would have share it.
+We should have the recording, we shouldn't need to rely on trust.
