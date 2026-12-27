@@ -1,8 +1,13 @@
 [
   {
     "name": "English en",
-    "count": 51,
+    "count": 52,
     "posts": [
+      {
+        "title": "\\\"You can see everything\\\" and the freedom of art",
+        "date": "2026-12-27",
+        "url": "/2026/12/27/you-can-see-everyhing-freedom-art.html"
+      },
       {
         "title": "Think before you let the robot act",
         "date": "2026-12-12",
@@ -612,6 +617,27 @@
     ]
   },
   {
+    "name": "movies",
+    "count": 3,
+    "posts": [
+      {
+        "title": "\\\"You can see everything\\\" and the freedom of art",
+        "date": "2026-12-27",
+        "url": "/2026/12/27/you-can-see-everyhing-freedom-art.html"
+      },
+      {
+        "title": "The Net by Irwin Winkler reminds us what the internet used to feel like",
+        "date": "2022-08-26",
+        "url": "/2022/08/26/the-net.html"
+      },
+      {
+        "title": "What the Wolf from Pulp Fiction teaches us about project management",
+        "date": "2021-05-27",
+        "url": "/2021/05/27/the-wolf.html"
+      }
+    ]
+  },
+  {
     "name": "personal information management PIM personal knowledge management PKM",
     "count": 3,
     "posts": [
@@ -735,22 +761,6 @@
         "title": "Wikipedia's page on the rule of three",
         "date": "2026-08-21",
         "url": "/2026/08/21/rule-of-three-wikipedia.html"
-      }
-    ]
-  },
-  {
-    "name": "movies",
-    "count": 2,
-    "posts": [
-      {
-        "title": "The Net by Irwin Winkler reminds us what the internet used to feel like",
-        "date": "2022-08-26",
-        "url": "/2022/08/26/the-net.html"
-      },
-      {
-        "title": "What the Wolf from Pulp Fiction teaches us about project management",
-        "date": "2021-05-27",
-        "url": "/2021/05/27/the-wolf.html"
       }
     ]
   },
