@@ -1,7 +1,7 @@
 ---
 title: "\"You can see everything\" and the freedom of art"
 tags: [English en, movies]
-mastodon: 
+mastodon: https://mastodon.social/@lucafeu/117857582998414610
 ---
 
 **SPOILER ALERT Spoilers for *You can see everything* (2026), directed by Nathan Fielder and Lance Oppenheim.**
