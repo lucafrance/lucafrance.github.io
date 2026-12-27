@@ -28,7 +28,7 @@ Cropped version of [509306865DH00013_TechCrunch](https://www.flickr.com/photos/t
 
 *You can see everything* is also interesting precisely because it is impossible to provide a truthful representation of Holmes.
 She is an inscrutable character, because her entire public persona is a performance.
-We can't even be sure that she actually cares about *The Dropout*, that might just be    part of the manipulation in portraying herself as a victim.
+We can't even be sure whether she actually cares about *The Dropout*, that might just be    part of the manipulation in portraying herself as a victim.
 
 Fielder and Oppenheim did a great job in communicating the ambiguity of the situation.
 There are multiple filters in the documentary delivering us unreliable information:
