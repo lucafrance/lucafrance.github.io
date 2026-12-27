@@ -11,7 +11,7 @@ In Fielder's recollection of the conversation with Holmes in prison, she claims 
 Amanda Seyfried, who portrayed Elisabeth in *The Dropout* and joins the movie halfway, addresses the criticism and defends her performance.
 Seyfried is right.
 
-[^hulu-press-release-the-dropout]: [page copy](/assets/2026/you-can-see-everyhthing/hulu-press-release-the-dropout.html)
+[^hulu-press-release-the-dropout]: [page copy](/assets/2026/you-can-see-everything/hulu-press-release-the-dropout.html)
 
 Seyfried claims that even if Holmes did use those words she said in particular, her actions in real life showed the same kind of intend.
 I believe Seyfried's defence is even stronger: it doesn't matter what Elisabeth actually said or intended at any moment.
