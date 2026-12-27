@@ -13,9 +13,9 @@ Seyfried is right.
 
 [^hulu-press-release-the-dropout]: [page copy](/assets/2026/you-can-see-everything/hulu-press-release-the-dropout.html)
 
-Seyfried claims that even if Holmes did not use those words she said in particular, her actions in real life showed the same kind of intend.
+Seyfried claims that even though she did not repeat verbatim the same words as Holmes in the series, her actions in real life showed the same kind of intend.
 I believe Seyfried's defence is even stronger: it doesn't matter what Elisabeth actually said or intended at any moment.
-You could have a scene where Elisabeth turns into a werewolf and eats the heart of Theranos' investors; it would still be a fair portrayal.
+You could have a scene where Elisabeth turns into a werewolf and eats the heart of Theranos' investors; it would still be a legitimate portrayal.
 The authors of *The Dropout* never had the pretence of any factual accuracy, they are free to include as many artistic licenses as they please.
 Art is free, even if public figures like Holmes don't like it.
 
@@ -28,17 +28,17 @@ Cropped version of [509306865DH00013_TechCrunch](https://www.flickr.com/photos/t
 The only issue would be if someone were trying to maliciously present false events as facts.
 *You can see everything* is also interesting precisely because it is impossible to provide a truthful representation of Holmes.
 She is an inscrutable character, because her entire public persona is a performance.
-We can't be sure that she even actually cares about *The Dropout*, that might be just part of the manipulation in portraying herself as a victim.
+We can't even be sure that she actually cares about *The Dropout*, that might be just part of the manipulation in portraying herself as a victim.
 
 Fielder and Oppenheim did a great job in communicating the ambiguity of the situation.
 There are multiple filters in the documentary delivering us unreliable information:
 - The general deception by Elisabeth Holmes and Billy Evans.
-- The interactions of Fielder with Holmes and Evans.
+- The personal interactions of Fielder with Holmes and Evans.
 - The artistic choices by Fielder and Oppenheim on what and how to present.
 - The production choices by A24.
 
-Having Seyfried re-enacting the scenes which couldn't be shot was a brilliant choice, because it fits thematically with the unease atmosphere of the documentary.
-The same person criticised by Holmes for her fictional portrayal, is the one portraying Holmes complaining about someone else portraying her unfavourably.
-Holmes does not deserve a better treatment and even if she did she is not entitled to one.
+Seyfried re-enacting the scenes which couldn't be shot was a brilliant choice, because it fits thematically with the uneasy atmosphere of the documentary.
+The same person criticised by Holmes for her fictional portrayal, is the one fictionally portraying Holmes complaining about someone else portraying her unfavourably.
+Holmes does not deserve a better treatment, and even if she did, she is not entitled to one.
 
 ## Footnotes
