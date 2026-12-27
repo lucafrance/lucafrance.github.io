@@ -19,21 +19,19 @@ You could have a scene where Elisabeth turns into a werewolf and eats the heart 
 The authors of *The Dropout* never had the pretence of any factual accuracy, they are free to include as many artistic licenses as they please.
 Art is free, even if public figures like Holmes don't like it.
 
+The only issue would be if someone were trying to maliciously present false events as facts.
+*You can see everything* is also interesting precisely because it is impossible to provide a truthful representation of Holmes.
+She is an inscrutable character, because her entire public persona is a performance.
+We can't be sure that she even actually cares about *The Dropout*, that might be just part of the manipulation in portraying herself as a victim.
 
+Fielder and Oppenheim did a great job in communicating the ambiguity of the situation.
+The documentary clearly communicates the multiple filters through which we get unreliable information:
+- The general deception by Elisabeth Holmes and Billy Evans.
+- The interactions of Fielder with Holmes and Evans.
+- The choices by Fielder and Oppenheim on what and how to present it in the movie.
 
-Amanda is right in *You can see everything* that it is not her task to instruct the public about the difference of dramatisations and real life.
-Being a public persona comes with the price of being potentially satirised on.
-There is an argument that Elisabeth deserves to be judged just for her actual crimes, not for the dramatised version of them.
-As a public figure, she still has to deal with the impact of *The Dropout* in her life, whether she deserves it or not (she does).
-She does not have to like it, but the freedom of the art prevails on her feelings (if she has any).
-
-*The Dropout* and *You can see everything* are not unique in influencing the public perception of the people they portray.
-In 2010 *The Social Network*, directed by David Fincher, showed an unfavourable portrayal of Mark Zuckerberg.
-Even if Zuckerberg did not deserve it (he does), it is his problem to deal with the consequences.
-In general, every fictional representation of real life or events is free.
-The only issue is if someone maliciously communicates fiction as facts.
-
-The case of Elisabeth Holmes is particularly interesting because she probably isn't hurt from *The Dropout*, she just cares about being portrayed as a victim.
-Her entire life is a performance, therefore one cannot be sure about anything she says.
+Having Seyfried re-enacting the scenes which couldn't be shot was a brilliant choice, because it fits thematically with the unease atmosphere of the documentary.
+The same person criticised by Holmes for her fictional portrayal, is the one portraying Holmes complaining about someone else portraying her unfavourably.
+Holmes does not deserve a better treatment and even if she did she is not entitled to one.
 
 ## Footnotes
