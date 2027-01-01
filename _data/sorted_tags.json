@@ -1,8 +1,13 @@
 [
   {
     "name": "English en",
-    "count": 52,
+    "count": 53,
     "posts": [
+      {
+        "title": "A better font for KeePass",
+        "date": "2027-01-01",
+        "url": "/2027/01/01/keepass-font.html"
+      },
       {
         "title": "\\\"You can see everything\\\" and the freedom of art",
         "date": "2026-12-27",
@@ -267,8 +272,13 @@
   },
   {
     "name": "Windows",
-    "count": 10,
+    "count": 11,
     "posts": [
+      {
+        "title": "A better font for KeePass",
+        "date": "2027-01-01",
+        "url": "/2027/01/01/keepass-font.html"
+      },
       {
         "title": "Different ways to put Harvey balls in PowerPoint ⭘ ◔ ◑ ◕ ⬤",
         "date": "2026-11-29",
