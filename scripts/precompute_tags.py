@@ -12,7 +12,11 @@ OUTPUT_FILE = ROOT / "_data" / "sorted_tags.json"
 def parse_scalar(value):
     value = value.strip()
     if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
-        return value[1:-1]
+        quote = value[0]
+        value = value[1:-1]
+        if quote == '"':
+            value = value.replace(r"\"", '"')
+        return value
     return value
 
 
