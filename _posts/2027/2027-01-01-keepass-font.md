@@ -2,7 +2,7 @@
 title: A better font for KeePass
 excerpt: I like KeePass on Windows 11 as password manager. I don’t like KeePass’ default font, which is the same one as the operating system, which is Segoe UI.
 tags: [English en, Windows]
-mastodon: 
+mastodon: https://mastodon.social/@lucafeu/117885745723814075
 ---
 
 I like [KeePass](https://keepass.info/) on Windows 11 as password manager.
